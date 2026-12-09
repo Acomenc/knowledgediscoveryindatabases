@@ -30,3 +30,6 @@ TimeSeries/lecture/
 .venv/
 __pycache__/
 *.pyc
+
+# Env
+*.env
