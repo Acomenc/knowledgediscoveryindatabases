@@ -1,0 +1,257 @@
+\documentclass[12pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{graphicx}
+\graphicspath{{../plots-erik/report-figures/figures/}}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black,
+    pdftitle={Stage 1: Avocado Price Time Series Forecasting},
+    pdfauthor={Project Team}
+}
+
+\setstretch{1.15}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+\title{\textbf{Domain Analysis, Data Study, and Objective Definition}\\
+\vspace{0.4em}
+\large Forecasting the Average Price of Avocados in certain regions}
+\author{Alessandro Comencini,Anton Henkel,Erik Sohner}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This report presents the initial study of the Avocado Prices dataset and defines a time-series forecasting task. The project aims to predict the average retail price of avocados over the next month using historical weekly observations.
+\end{abstract}
+
+\section{Domain Description}
+
+\subsection{Application domain}
+ Reliable price forecasts can support purchasing decisions, inventory planning, pricing strategies, and the analysis of market trends.
+
+
+\section{Data Study}
+
+\subsection{General structure}
+It contains approximately 18,249 rows and 14 columns. The observations are weekly, and each row corresponds to a date, region, and avocado type. A time series is therefore one combination of \texttt{region} and \texttt{type}, for example the weekly price of conventional avocados in Chicago: 54 regions $\times$ 2 types give 108 series over 169 weeks (4 January 2015 to 25 March 2018).
+
+\subsection{Attributes}
+
+\begin{longtable}{p{0.25\textwidth} p{0.19\textwidth} p{0.48\textwidth}}
+\caption{dataset attributes}
+\label{tab:variables}\\
+\toprule
+\textbf{Attribute} & \textbf{Data type} & \textbf{Description and possible role}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Attribute} & \textbf{Data type} & \textbf{Description and possible role}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\texttt{Date} & Date/time & Date of the weekly observation.\\
+\texttt{AveragePrice} & Numerical (continuous) & Average price per avocado.\\
+\texttt{Total Volume} & Numerical & Total number of avocados sold, loose and in bags.\\
+\texttt{4046} & Numerical & Number of small Hass avocados (about 3--5\,oz, PLU 4046) sold loose.\\
+\texttt{4225} & Numerical & Number of large Hass avocados (about 8--10\,oz, PLU 4225) sold loose.\\
+\texttt{4770} & Numerical & Number of extra-large Hass avocados (about 10--15\,oz, PLU 4770) sold loose.\\
+\texttt{Total Bags} & Numerical & Number of avocados sold in bags, all bag sizes (not the number of bags).\\
+\texttt{Small Bags} & Numerical & Number of avocados sold in small bags.\\
+\texttt{Large Bags} & Numerical & Number of avocados sold in large bags.\\
+\texttt{XLarge Bags} & Numerical & Number of avocados sold in extra-large bags.\\
+\texttt{type} & Categorical & Avocado type, generally \textit{conventional} or \textit{organic}.\\
+\texttt{year} & Integer/categorical & Calendar year of the observation; derivable from \texttt{Date}.\\
+\texttt{region} & Categorical & Geographic market or region associated with the observation.\\
+Index column (if present) & Identifier/index & to be removed when creating models.\\
+\end{longtable}
+
+Table~\ref{tab:sample} shows the first row of the file. Each row is one week of one avocado type in one region. The parts add up: the three PLU columns and \texttt{Total Bags} give \texttt{Total Volume}, and the three bag columns give \texttt{Total Bags}. The unnamed index column restarts at 0 for every region, type and year and counts the weeks backwards from the last week of that year, so it carries no information beyond \texttt{Date}.
+
+\begin{table}[H]
+\centering
+\small
+\caption{First row of the dataset (Albany, conventional, week of 27 December 2015).}
+\label{tab:sample}
+\begin{tabular}{rlrrrrr}
+\toprule
+\textit{(index)} & \texttt{Date} & \texttt{AveragePrice} & \texttt{Total Volume} & \texttt{4046} & \texttt{4225} & \texttt{4770}\\
+\midrule
+0 & 2015-12-27 & 1.33 & 64\,236.62 & 1\,036.74 & 54\,454.85 & 48.16\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{rrrrlrl}
+\toprule
+\texttt{Total Bags} & \texttt{Small Bags} & \texttt{Large Bags} & \texttt{XLarge Bags} & \texttt{type} & \texttt{year} & \texttt{region}\\
+\midrule
+8\,696.87 & 8\,603.62 & 93.25 & 0.00 & conventional & 2015 & Albany\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:map} places the 42 metro markets on a map. Sales are concentrated in a few large markets: Los Angeles alone sells about 3.0 million avocados per week, while the smallest metros sell under 0.1 million. Prices differ by region: avocados are cheapest in the South-West and Texas (Phoenix--Tucson 0.71\,USD, Dallas and Houston around 0.8\,USD per avocado) and most expensive in the North-East (1.37--1.40\,USD in New York, Philadelphia, Hartford--Springfield and upstate New York).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D0_region_bubble_map.png}
+    \caption{The 42 metro markets. Bubble area: mean weekly sales (\texttt{Total Volume}, both types); colour: sales-weighted average price over January 2015 -- March 2018. Positions are the main city of each metro (midpoint for two-city metros); state outlines from the US Census Bureau (2018).}
+    \label{fig:map}
+\end{figure}
+
+three year observation period.
+Average Price range
+
+
+Across the 42 metro markets, prices are moderately spread, while the volume columns are heavily skewed and span several orders of magnitude. Some organic columns are mostly empty: loose organic extra-large avocados (PLU 4770) are not sold in 69\,\% of metro-weeks, and organic avocados in extra-large bags in 99\,\%.
+
+The three PLU columns (avocados sold loose) and the three bag columns (avocados sold in bags) add up to \texttt{Total Volume} (within 0.4\,\%). Both are therefore counts of avocados, and the bag columns describe the bag size, not the fruit size; the size of bagged fruit is not recorded. Figure~\ref{fig:stackplu} shows how national sales split into these parts. The bagged share roughly doubles over the observation period: from 17\,\% to 33\,\% for conventional and from 28\,\% to 65\,\% for organic avocados (first versus last 52 weeks).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D5_stack_plu_bags.png}
+    \caption{National (TotalUS) weekly sales by PLU and bag type, in million avocados (top) and as shares of weekly volume (bottom).}
+    \label{fig:stackplu}
+\end{figure}
+
+Organic avocados are a small part of the market (Figure~\ref{fig:stacktype}). Their share of national volume grows from 2.0\,\% to 3.5\,\% (first versus last 52 weeks).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D6_organic_share.png}
+    \caption{Organic share of national (TotalUS) weekly sales volume. Shaded: validation and test periods.}
+    \label{fig:stacktype}
+\end{figure}
+
+Organic avocados are also clearly more expensive (Figure~\ref{fig:typeprices}). On sales-weighted average over the 42 metros, organic costs 53\,\% more than conventional in 2015 and 37\,\% more in 2017; the gap narrows mainly because the conventional price rises. The premium is lowest when conventional prices peak (2\,\% in the week of 26 March 2017) and highest when they drop (90\,\% in the week of 7 February 2016).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D10_type_prices.png}
+    \caption{Weekly average price of conventional and organic avocados across the 42 metros, weighted by each metro's sales of that type in that week (top), and the organic premium in percent (bottom). Shaded: validation and test periods.}
+    \label{fig:typeprices}
+\end{figure}
+
+Figure~\ref{fig:weightedprice} shows the distribution of the price itself across the 42 metros, with conventional and organic avocados together. For each week, the 5, 10, 25, 50, 75, 90 and 95\,\% quantiles are connected over time, with darker shades towards the middle. Each series counts by its sales rather than as one data point (Appendix~\ref{app:weighting}). The sales-weighted median ranges from 0.73 to 1.69\,USD per avocado; in a typical week the middle half of sales spans 33\,¢ and the middle 90\,\% spans 75\,¢.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D7_weighted_price_by_week.png}
+    \caption{Weekly average price across the 42 metros, conventional and organic together, weighted by sales. Shaded ranges between the 5, 10, 25, 75, 90 and 95\,\% quantiles, darker towards the middle; black line: sales-weighted median. Weights are explained in Appendix~\ref{app:weighting}.}
+    \label{fig:weightedprice}
+\end{figure}
+
+Figure~\ref{fig:weightedprice} shows where prices are; Figure~\ref{fig:weightedchange} shows how uniformly they change across regions. It applies the same weighted quantiles to the change from last week, drawn as one box per week: a thin line from 5 to 95\,\%, a thicker one from 10 to 90\,\%, a box from 25 to 75\,\% and a dot for the median. If all regions moved together, each box would be narrow and lie entirely above or below zero. This is rarely the case: only in 29\,\% of weeks does the middle half of sales move in the same direction. In a typical week the middle half of sales spans 11\,¢ and the middle 90\,\% spans 36\,¢.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D8_weighted_change_by_week.png}
+    \caption{Weekly price change across the 42 metros, conventional and organic together, weighted by sales. Per week: 5--95\,\% (thin line), 10--90\,\% (thick line), 25--75\,\% (box) and the weighted median (dot). Weights are explained in Appendix~\ref{app:weighting}.}
+    \label{fig:weightedchange}
+\end{figure}
+
+Prices and sales move in opposite directions within the same week (Figure~\ref{fig:pricevolume}). In weeks when the average price falls, more avocados are sold: the correlation of the weekly price change and the change in total sales is $r = -0.87$ (95\,\% confidence interval $-0.90$ to $-0.83$), and a price that is 1\,\% lower goes together with about 1.7\,\% more sales (interval 1.5 to 1.9\,\%). Sales swing about twice as much as the price. The relationship holds within every single series: the slope is negative for all 84 city--type series (median $-1.45$). This is an association within the same week, not a demand elasticity, because supply shifts and promotions both lower the price and raise sales at the same time. Appendix~\ref{app:pricevolume} describes the calculation.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{D9_price_vs_volume_change.png}
+    \caption{Weekly price change (black: average log change over the 84 metro series with fixed sales weights) and change in total sales volume (orange: log change), both $\times 100$, roughly in percent. Shaded: validation and test periods. Method in Appendix~\ref{app:pricevolume}.}
+    \label{fig:pricevolume}
+\end{figure}
+
+Figure~\ref{fig:similarity} compares the shape of the price series of every pair of metros with dynamic time warping (DTW). Each series is first scaled to mean 0 and standard deviation 1, so only its shape counts, not its level. DTW then aligns the two series and lets one lead or lag the other by up to four weeks before summing the remaining differences; 0 means identical shapes. Distances range from 1.7 to 13.4 (mean 7.2). The closest metros are neighbours: Miami, Orlando, Tampa and Jacksonville (mean distance 2.3), Charlotte and Raleigh--Greensboro (2.2), Los Angeles and San Diego (2.4), and New York and Philadelphia (2.6). The North-East corridor from Washington to Boston (3.8) and the Pacific North-West (Seattle, Portland, Spokane, 3.2) form further blocks. Pittsburgh (mean distance 11.3 to the other metros) and upstate New York (Buffalo--Rochester 9.9, Syracuse and Albany 8.9) follow their own course.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{D11_similarity_matrix.png}
+    \caption{DTW distance between the price series of the 42 metros (both types combined with fixed sales weights; each series z-normalised; warping window $\pm 4$ weeks; January 2015 -- November 2017, test weeks excluded). Dark = similar shape. Metros are ordered by hierarchical clustering (average linkage) so that similar ones sit next to each other.}
+    \label{fig:similarity}
+\end{figure}
+
+\subsection{Data quality and preprocessing}
+% Bullet points first; to be written out as text.
+\begin{itemize}
+    \item \textbf{Hierarchy and selection.} Regions sit on three levels: national (TotalUS), 8 macro regions, 3 state areas and 42 metros. The 8 macro regions add up exactly to TotalUS (ratio 1.0000 in all 338 type-weeks), so mixing levels counts sales twice. The 42 metros cover about 60\,\% of national volume. Only the metros are used. (Figures D1, P1.)
+    \item \textbf{Placeholder value.} Organic TotalUS is exactly 1.00\,USD for 6 weeks (5 July -- 9 August 2015) while the median metro costs 1.78\,USD; no metro price equals 1.00 in those weeks. Set to missing where TotalUS is shown. (P2a.)
+    \item \textbf{Missing weeks.} Only organic WestTexNewMexico misses 3 weeks (6 December 2015, 18 and 25 June 2017). It is a state area, so it is outside the 42 metros anyway; windows touching a gap would be skipped. (D1, P2b.)
+    \item \textbf{Outliers.} A Hampel filter (12 weeks, 3\,MAD) flags 4.5\,\% of metro price-weeks. They are kept as real price moves. Open: the team filtered only volume. (P2c.)
+    \item \textbf{Zero sales.} Organic extra-large avocados are not sold in 69\,\% of metro-weeks, organic extra-large bags in 99\,\%; these columns carry almost no information for organic.
+    \item \textbf{Redundant columns.} The index column restarts every region, type and year and is dropped; \texttt{year} is derivable from \texttt{Date}; \texttt{Total Volume} and \texttt{Total Bags} are sums of other columns (within 0.4\,\%).
+    \item \textbf{Type as a split.} Conventional and organic are modelled as separate series, not pooled with a binary feature (pooling changes results by at most $\pm 0.04$ relative MAE).
+    \item \textbf{Transformation.} Price levels are not stationary (ADF rejects a unit root in 14 of 42 metros, train weeks); weekly changes are (42 of 42) and partly reverse the following week (lag-1 autocorrelation $-0.28$). Models therefore predict the change relative to the last price. (P3.)
+    \item \textbf{Aggregation.} Prices of several regions are combined with sales weights (Appendix~\ref{app:weighting}).
+    \item \textbf{Split and windows.} Chronological split 80/10/10 (135 / 17 / 17 weeks); 24-week input, 4-week target; 11\,413 / 1\,470 / 1\,482 windows. The test weeks are used once at the end. (P6.)
+\end{itemize}
+
+\subsection{Target variable}
+The target variable is \texttt{AveragePrice}, measured in US dollars per avocado. The preliminary objective is to estimate its future values for one month .
+
+Because observations are weekly, a month does not correspond to an exact fixed number of observations. For this project the next month will be four weekly steps ahead.
+\section{Objective Definition}
+
+\subsection{Main objective}
+The main objective is:
+
+\begin{quote}
+\textbf{To develop and evaluate a time-series forecasting model that predicts the average weekly price of avocados approximately one month into the future, using  observations from the Avocado Prices dataset.}
+\end{quote}
+
+\appendix
+\section{Sales weighting of weekly prices and price changes}
+\label{app:weighting}
+
+Figures~\ref{fig:weightedprice} and~\ref{fig:weightedchange} summarise, for every week, how the price and the price change are distributed across the 42 metro markets, with conventional and organic avocados pooled into 84 series. Counting each series as one data point would give a small market the same influence as New York or Los Angeles, and organic the same influence as conventional although it is only 2--4\,\% of sales. Each series is therefore weighted by its sales.
+
+\paragraph{Price and price change.} For series $r$ (a city and avocado type) in week $t$, the price is $p_{r,t}$ (\texttt{AveragePrice}) and the change is
+\[
+\Delta p_{r,t} = p_{r,t} - p_{r,t-1},
+\]
+both in US dollars per avocado.
+
+\paragraph{Weight for the price.} A price belongs to one week, so it is weighted by that week's sales, $w_{r,t} = V_{r,t}$, where $V_{r,t}$ is \texttt{Total Volume}. The weighted median is then the price at which the middle avocado of that week was sold.
+
+\paragraph{Weight for the price change.} A change describes two weeks, so neither week's sales alone is a fair weight. Last week's sales ignore the week in which the change is observed. This week's sales react to the change itself: when a series' price falls, it sells more in the same week (correlation of weekly volume and price changes $-0.49$ for small and $-0.65$ for large conventional avocados), so price drops would be over-weighted. The weight is the average of both weeks,
+\[
+w_{r,t} = \tfrac{1}{2}\left(V_{r,t-1} + V_{r,t}\right),
+\]
+Only the 42 metros are used, because the regional and national series contain the same sales again (the eight macro regions add up exactly to TotalUS).
+
+\paragraph{Weighted quantiles.} For a week $t$, sort the values $x_{(1)} \le \dots \le x_{(n)}$ (prices or changes) with their weights $w_{(1)}, \dots, w_{(n)}$ and give each value the cumulative position
+\[
+c_i = \frac{\sum_{j \le i} w_{(j)} - \tfrac{1}{2} w_{(i)}}{\sum_{j=1}^{n} w_{(j)}}.
+\]
+The weighted $q$-quantile is found by linear interpolation of $x_{(i)}$ over $c_i$. Both figures show the 5, 10, 25, 50, 75, 90 and 95\,\% quantiles: Figure~\ref{fig:weightedprice} connects them into bands over time, Figure~\ref{fig:weightedchange} draws one box per week (the box holds the middle half of sales, the dot is the weighted median).
+
+\paragraph{Effect of the weighting.} For prices the weighting matters: the unweighted median is about 27\,¢ higher, because unweighted the 42 organic series count as much as the 42 conventional ones, and small markets as much as large ones. For price changes the weighted and unweighted medians differ by a median of only 1.6\,¢ per week. The weighting matters most in weeks when the large markets move differently from the many small ones.
+
+\section{Price change versus sales change}
+\label{app:pricevolume}
+
+\paragraph{Log changes.} For series $r$ in week $t$ the price change is $x_{r,t} = 100\,(\ln p_{r,t} - \ln p_{r,t-1})$ and the change in total sales is $y_t = 100\,(\ln V_t - \ln V_{t-1})$, where $V_t$ is the summed \texttt{Total Volume} of all 84 metro series. Log changes are symmetric (a rise and the same fall back have the same size), comparable across cities and types with different price levels, and both quantities are on the same scale, so one axis suffices and the slope reads as ``percent more sales per percent lower price''.
+
+\paragraph{Fixed weights.} The average price change is $x_t = \sum_r \bar w_r\, x_{r,t} / \sum_r \bar w_r$, with $\bar w_r$ the mean \texttt{Total Volume} of series $r$ over the training weeks. Weights that contain the current week's sales would put part of $y_t$ into $x_t$; fixed weights avoid this link. Weighting by the current or the previous week's sales gives almost the same correlation ($-0.83$ to $-0.84$ on the absolute scale), and the unweighted mean gives $-0.72$, so the result does not depend on the weighting.
+
+\paragraph{Uncertainty.} Weekly changes are not independent (the sales change has a lag-1 autocorrelation of $-0.29$), so the confidence intervals come from a moving-block bootstrap: 4\,000 resamples of the weeks in blocks of 8 consecutive weeks, recomputing the correlation and the least-squares slope of $y_t$ on $x_t$ each time; the intervals are the 2.5 and 97.5\,\% quantiles.
+
+\paragraph{Check within series.} Averages over many series can show a stronger relationship than any single series. For each of the 84 series, the slope of its own sales change on its own price change is therefore estimated separately: it is negative in all 84 series, with a median of $-1.44$ for conventional and $-1.47$ for organic avocados, close to the $-1.7$ of the aggregate.
+
+\end{document}

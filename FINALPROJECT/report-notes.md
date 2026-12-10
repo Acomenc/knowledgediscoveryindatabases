@@ -35,6 +35,13 @@ pooled binary feature.
 | Prices | Median 1.13 USD conventional, 1.63 USD organic | [D2 distributions](plots-erik/report-figures/figures/D2_distributions.png) |
 | Volumes | Span five orders of magnitude across levels; organic is 2.8 % of national volume | D2, [D3 national over time](plots-erik/report-figures/figures/D3_national_over_time.png) |
 | Rows per type | 9,126 conventional, 9,123 organic | — |
+| Variable distributions | Volumes are heavily skewed (log scale needed); organic extra large is zero in 69 % of metro-weeks | text only (density figure dropped) |
+| PLUs and bags | PLUs + bag types add up to Total Volume; bagged share rises 17 % → 33 % (conventional), 28 % → 65 % (organic) | [D5 stack plot](plots-erik/report-figures/figures/D5_stack_plu_bags.png) |
+| Sales by type | Organic grows from 2.0 % to 3.5 % of national volume | [D6 organic share](plots-erik/report-figures/figures/D6_organic_share.png) |
+| Price by type | Sales-weighted (42 metros): organic premium 53 % (2015) → 37 % (2017), 46 % in early 2018; lowest 2 % (26 Mar 2017), highest 90 % (7 Feb 2016) | [D10](plots-erik/report-figures/figures/D10_type_prices.png) |
+| Weekly price across regions | Sales-weighted quantiles per week (5–95 %), both types pooled; weighted median 0.73–1.69 USD; unweighted median about 27 ¢ higher | [D7](plots-erik/report-figures/figures/D7_weighted_price_by_week.png) |
+| Weekly change across regions | Same for the weekly change (weight = average sales of last and this week); in 29 % of weeks the middle half of sales moves in one direction | [D8](plots-erik/report-figures/figures/D8_weighted_change_by_week.png) |
+| Price similarity of metros | DTW on z-normalised prices (±4 weeks): distances 1.7–13.4, mean 7.2; Florida four 2.3, Charlotte–Raleigh 2.2, LA–San Diego 2.4, NE corridor 3.8; Pittsburgh (11.3) and upstate NY most unusual. Replaced the change-correlation version in the report; that one lives on in finding 8 | [D11](plots-erik/report-figures/figures/D11_similarity_matrix.png) |
 | Size mix | A fixed market fingerprint: market explains about 92 % of the small-avocado share, season at most 0.9 % | [size-mix decomposition](plots-erik/size-mix/figures/05_decomposition__type-conventional__share_base-plu_sum.png) |
 
 ## 3. Preprocessing
@@ -121,6 +128,15 @@ predicts worst but gives a readable map (Florida amplifies short-term moves
 changes barely help (Florida 21.2 ¢ → 20.9 ¢, persistence 16.7 ¢).
 - [hero](plots-erik/given-others/figures/fig1_hero__h-4.png) · [decomposition map](plots-erik/given-others/figures/fig4_decomp_loadings.png)
 
+**8. Regions form four price clusters.** Pairwise price similarity of the 42
+regions (correlation of weekly log price changes) and its spectral
+decomposition: the common movement carries 27 % of price variation and only 3
+eigenvalues exceed noise. Spectral clustering (eigengap, k = 4): a large inland
+group (21), Florida and the South-East (11), the North-East corridor (6,
+tightest, +0.64 inside) and upstate New York (+ St. Louis), which moves with no
+one else (+0.06).
+- [similarity matrix with clusters](plots-erik/similarity-spectral/figures/fig1_region_price_similarity.png) · [spectrum and eigengap](plots-erik/similarity-spectral/figures/fig2_spectrum.png) · [eigenvector map](plots-erik/similarity-spectral/figures/fig3_eigenvector_map.png)
+
 ### Side findings
 
 - **Organic is a shock absorber.** Premium 54 % (2015) → 33 % (2017), mainly
@@ -174,6 +190,19 @@ changes barely help (Florida 21.2 ¢ → 20.9 ¢, persistence 16.7 ¢).
 ---
 
 ## Open and promising ideas
+
+**To think about for the Data Study (noted 10 Dec 2026):**
+- Which real time-series properties and findings to show there (trend /
+  season / noise, autocorrelation, stationarity, the early-February dip,
+  volatility per region). The "Time-series perspective" subsection was removed
+  because the whole data section takes that view; the P3 facts currently sit
+  only as a bullet in "Data quality and preprocessing".
+- A good visualisation of size composition (PLU 4046 / 4225 / 4770 shares) versus
+  price. Starting point: the Simpson's paradox side finding (across cities more
+  small avocados → cheaper, within a city slightly dearer).
+- "Data quality and preprocessing" in main.tex is bullet points only; to be
+  written out as text, with figures D1, P1, P2, P3, P6.
+
 
 | Idea | Why promising | Effort |
 |---|---|---|
