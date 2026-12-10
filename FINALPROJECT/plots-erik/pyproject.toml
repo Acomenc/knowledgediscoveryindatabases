@@ -1,0 +1,13 @@
+[project]
+name = "avocado-plots-erik"
+version = "0.1.0"
+description = "Parameter-sweep exploration plots for the avocado KDD project"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "statsmodels>=0.14",
+]

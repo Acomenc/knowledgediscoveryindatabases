@@ -1,0 +1,15 @@
+measure	subtracted_reference	blocks	markets	paired_points	median_pearson_r	peak_within_4_weeks	r_at_least_0_50_and_peak_within_4	modal_peak_week_2015	markets_at_modal_peak_2015	markets_peaking_week_29_2015
+organic	none	all	42	13	0.28720123	11	4	29	11	11
+organic	none	omit blocks 25 and 29	42	11	0.31593219	15	7	37	13	0
+organic	TotalUS organic	all	42	13	-0.03190962	12	2	29	42	42
+organic	TotalUS organic	omit blocks 25 and 29	42	11	0.24195356	16	2	17	15	0
+organic	other markets median organic	all	42	13	0.18670409	9	2	17	9	2
+organic	other markets median organic	omit blocks 25 and 29	42	11	0.16649621	9	1	17	10	0
+organic	other markets weighted organic	all	42	13	0.22405381	13	1	17	14	2
+organic	other markets weighted organic	omit blocks 25 and 29	42	11	0.26245906	15	3	17	14	0
+paired premium	none	all	42	13	0.08049387	14	4	37	14	2
+paired premium	none	omit blocks 25 and 29	42	11	0.09231712	14	3	37	13	0
+paired premium	TotalUS premium	all	42	13	0.00771435	9	2	29	42	42
+paired premium	TotalUS premium	omit blocks 25 and 29	42	11	0.19404621	14	3	17	14	0
+paired premium	other markets median paired premium	all	42	13	0.11924338	10	2	33	7	1
+paired premium	other markets median paired premium	omit blocks 25 and 29	42	11	0.18682318	13	4	33	9	0
