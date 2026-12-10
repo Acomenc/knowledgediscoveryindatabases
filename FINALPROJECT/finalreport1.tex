@@ -1,0 +1,124 @@
+\documentclass[12pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{amsmath}
+\usepackage{float}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black,
+    pdftitle={Stage 1: Avocado Price Time Series Forecasting},
+    pdfauthor={Project Team}
+}
+
+\setstretch{1.15}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+\title{\textbf{Domain Analysis, Data Study, and Objective Definition}\\
+\vspace{0.4em}
+\large Forecasting the Average Price of Avocados in certain regions}
+\author{Alessandro Comencini,Anton Henkel,Erik Sohner}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This report presents the initial study of the Avocado Prices dataset and defines a time-series forecasting task. The project aims to predict the average retail price of avocados over the next month using historical weekly observations.
+\end{abstract}
+
+\section{Domain Description}
+
+\subsection{Application domain}
+ Reliable price forecasts can support purchasing decisions, inventory planning, pricing strategies, and the analysis of market trends.
+
+
+\subsection{Time-series perspective}
+ In this dataset, observations are recorded weekly. The date is therefore the temporal index, and \texttt{AveragePrice} is the target variable to be forecast.
+
+The data contains multiple groups rather than a single homogeneous series. A series can be defined by a combination of \texttt{region} and \texttt{type}. For example, the weekly average price of conventional avocados in one region forms one series, while organic avocados in the same region form another. The dataset includes 54 regions and two avocado types, giving up to
+\[
+54 \times 2 = 108
+\]
+region--type series, subject to the availability of observations in each group.
+
+The available records cover January 2015 to March 2018, so the dataset contains a little over three years of weekly history. This is sufficient for a forecasting model 
+
+\section{Data Study}
+
+\subsection{General structure}
+It contains approximately 18,249 rows and 14 columns. The observations are weekly, and each row corresponds to a date, region, and avocado type.
+
+\subsection{Attributes}
+
+\begin{longtable}{p{0.25\textwidth} p{0.19\textwidth} p{0.48\textwidth}}
+\caption{dataset attributes}
+\label{tab:variables}\\
+\toprule
+\textbf{Attribute} & \textbf{Data type} & \textbf{Description and possible role}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Attribute} & \textbf{Data type} & \textbf{Description and possible role}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\texttt{Date} & Date/time & Date of the weekly observation.\\
+\texttt{AveragePrice} & Numerical (continuous) & Average price per avocado.\\
+\texttt{Total Volume} & Numerical & Total number of avocados sold.\\
+\texttt{4046} & Numerical & Sales volume associated with PLU 4046.\\
+\texttt{4225} & Numerical & Sales volume associated with PLU 4225.\\
+\texttt{4770} & Numerical & Sales volume associated with PLU 4770.\\
+\texttt{Total Bags} & Numerical & Total number of bags sold.\\
+\texttt{Small Bags} & Numerical & Number of small bags sold.\\
+\texttt{Large Bags} & Numerical & Number of large bags sold.\\
+\texttt{XLarge Bags} & Numerical & Number of extra-large bags sold.\\
+\texttt{type} & Categorical & Avocado type, generally \textit{conventional} or \textit{organic}.\\
+\texttt{year} & Integer/categorical & Calendar year of the observation; derivable from \texttt{Date}.\\
+\texttt{region} & Categorical & Geographic market or region associated with the observation.\\
+Index column (if present) & Identifier/index & to be removed when creating models.\\
+\end{longtable}
+
+Sample data row
+
+three year observation period.
+Average Price range
+
+
+Some denisty plots for the different data.
+
+stack plot of plu and bags
+
+also stack plot for sales by type
+
+plot showing distribution of change across regions: time on x, on y is box plot like (but one region should not count as one data point, should better be weighted by sales, but neither last week or this week on its own makes sense)
+
+.
+
+\subsection{Target variable}
+The target variable is \texttt{AveragePrice}, measured in US dollars per avocado. The preliminary objective is to estimate its future values for one month .
+
+Because observations are weekly, a month does not correspond to an exact fixed number of observations. For this project the next month will be four weekly steps ahead.
+\section{Objective Definition}
+
+\subsection{Main objective}
+The main objective is:
+
+\begin{quote}
+\textbf{To develop and evaluate a time-series forecasting model that predicts the average weekly price of avocados approximately one month into the future, using  observations from the Avocado Prices dataset.}
+\end{quote}
+\end{document}
