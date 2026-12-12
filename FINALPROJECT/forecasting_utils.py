@@ -73,8 +73,6 @@ def label(c):
         bits.append(f"{c['params']['k']} weeks")
     if c["model"] == "ARIMA":
         bits.append(str(tuple(c["params"]["order"])))
-    if c["model"] == "Ensemble":
-        bits.append(" + ".join(m["model"] for m in c["members"]))
     return " · ".join(bits)
 
 # ----------------------------------------------------------------------------- learning models
@@ -155,8 +153,6 @@ def predict(c, b):
         p = baseline(c, b)
     elif c["model"] == "ARIMA":
         p = arima(c["params"]["order"], b)
-    elif c["model"] == "Ensemble":                                   # equal-weight average, nothing tuned
-        p = np.mean([predict(m, b) for m in c["members"]], axis=0)
     else:
         p = supervised(c, b)
     assert p.shape == (len(P), len(origins(b)), H) and np.isfinite(p).all()
