@@ -1,0 +1,833 @@
+market	type	variant	date	sunday_of_year	price_usd	trend_usd	seasonal_usd	remainder_usd	observations_for_seasonal_phase
+Albany	conventional	linear_with_week_effects	2015-01-04	1	1.22000000	1.08667160	-0.04859467	0.18192308	2
+Albany	conventional	linear_with_week_effects	2015-01-11	2	1.24000000	1.09001479	0.08306213	0.06692308	2
+Albany	conventional	linear_with_week_effects	2015-01-18	3	1.17000000	1.09335799	0.03471893	0.04192308	2
+Albany	conventional	linear_with_week_effects	2015-01-25	4	1.06000000	1.09670118	-0.04362426	0.00692308	2
+Albany	conventional	linear_with_week_effects	2015-02-01	5	0.99000000	1.10004438	-0.11196746	0.00192308	2
+Albany	conventional	linear_with_week_effects	2015-02-08	6	0.99000000	1.10338757	-0.16031065	0.04692308	2
+Albany	conventional	linear_with_week_effects	2015-02-15	7	1.06000000	1.10673077	-0.09865385	0.05192308	2
+Albany	conventional	linear_with_week_effects	2015-02-22	8	1.07000000	1.11007396	-0.02199704	-0.01807692	2
+Albany	conventional	linear_with_week_effects	2015-03-01	9	0.99000000	1.11341716	-0.07534024	-0.04807692	2
+Albany	conventional	linear_with_week_effects	2015-03-08	10	1.07000000	1.11676036	-0.03368343	-0.01307692	2
+Albany	conventional	linear_with_week_effects	2015-03-15	11	1.11000000	1.12010355	-0.06202663	0.05192308	2
+Albany	conventional	linear_with_week_effects	2015-03-22	12	1.12000000	1.12344675	0.00963018	-0.01307692	2
+Albany	conventional	linear_with_week_effects	2015-03-29	13	1.02000000	1.12678994	0.04128698	-0.14807692	2
+Albany	conventional	linear_with_week_effects	2015-04-05	14	1.16000000	1.13013314	-0.21205621	0.24192308	2
+Albany	conventional	linear_with_week_effects	2015-04-12	15	1.13000000	1.13347633	0.07460059	-0.07807692	2
+Albany	conventional	linear_with_week_effects	2015-04-19	16	1.19000000	1.13681953	-0.01874260	0.07192308	2
+Albany	conventional	linear_with_week_effects	2015-04-26	17	1.22000000	1.14016272	-0.02708580	0.10692308	2
+Albany	conventional	linear_with_week_effects	2015-05-03	18	1.20000000	1.14350592	-0.11542899	0.17192308	2
+Albany	conventional	linear_with_week_effects	2015-05-10	19	1.26000000	1.14684911	0.03122781	0.08192308	2
+Albany	conventional	linear_with_week_effects	2015-05-17	20	1.43000000	1.15019231	0.15788462	0.12192308	2
+Albany	conventional	linear_with_week_effects	2015-05-24	21	1.19000000	1.15353550	0.02454142	0.01192308	2
+Albany	conventional	linear_with_week_effects	2015-05-31	22	1.23000000	1.15687870	0.11619822	-0.04307692	2
+Albany	conventional	linear_with_week_effects	2015-06-07	23	1.07000000	1.16022189	0.02285503	-0.11307692	2
+Albany	conventional	linear_with_week_effects	2015-06-14	24	1.32000000	1.16356509	0.09951183	0.05692308	2
+Albany	conventional	linear_with_week_effects	2015-06-21	25	1.27000000	1.16690828	0.09116864	0.01192308	2
+Albany	conventional	linear_with_week_effects	2015-06-28	26	1.37000000	1.17025148	0.17782544	0.02192308	2
+Albany	conventional	linear_with_week_effects	2015-07-05	27	1.35000000	1.17359467	0.12448225	0.05192308	2
+Albany	conventional	linear_with_week_effects	2015-07-12	28	1.05000000	1.17693787	-0.18386095	0.05692308	2
+Albany	conventional	linear_with_week_effects	2015-07-19	29	1.26000000	1.18028107	0.01779586	0.06192308	2
+Albany	conventional	linear_with_week_effects	2015-07-26	30	1.11000000	1.18362426	0.01445266	-0.08807692	2
+Albany	conventional	linear_with_week_effects	2015-08-02	31	1.45000000	1.18696746	0.25610947	0.00692308	2
+Albany	conventional	linear_with_week_effects	2015-08-09	32	1.12000000	1.19031065	0.02276627	-0.09307692	2
+Albany	conventional	linear_with_week_effects	2015-08-16	33	1.33000000	1.19365385	-0.01557692	0.15192308	2
+Albany	conventional	linear_with_week_effects	2015-08-23	34	1.34000000	1.19699704	0.10107988	0.04192308	2
+Albany	conventional	linear_with_week_effects	2015-08-30	35	1.07000000	1.20034024	-0.16226331	0.03192308	2
+Albany	conventional	linear_with_week_effects	2015-09-06	36	1.11000000	1.20368343	-0.01560651	-0.07807692	2
+Albany	conventional	linear_with_week_effects	2015-09-13	37	1.28000000	1.20702663	0.03105030	0.04192308	2
+Albany	conventional	linear_with_week_effects	2015-09-20	38	1.33000000	1.21036982	0.06270710	0.05692308	2
+Albany	conventional	linear_with_week_effects	2015-09-27	39	0.99000000	1.21371302	0.00436391	-0.22807692	2
+Albany	conventional	linear_with_week_effects	2015-10-04	40	1.31000000	1.21705621	0.10602071	-0.01307692	2
+Albany	conventional	linear_with_week_effects	2015-10-11	41	1.28000000	1.22039941	-0.10232249	0.16192308	2
+Albany	conventional	linear_with_week_effects	2015-10-18	42	1.12000000	1.22374260	-0.05066568	-0.05307692	2
+Albany	conventional	linear_with_week_effects	2015-10-25	43	1.07000000	1.22708580	-0.18400888	0.02692308	2
+Albany	conventional	linear_with_week_effects	2015-11-01	44	1.02000000	1.23042899	-0.07735207	-0.13307692	2
+Albany	conventional	linear_with_week_effects	2015-11-08	45	0.98000000	1.23377219	-0.01569527	-0.23807692	2
+Albany	conventional	linear_with_week_effects	2015-11-15	46	0.99000000	1.23711538	-0.01903846	-0.22807692	2
+Albany	conventional	linear_with_week_effects	2015-11-22	47	1.26000000	1.24045858	0.08261834	-0.06307692	2
+Albany	conventional	linear_with_week_effects	2015-11-29	48	1.28000000	1.24380178	0.06927515	-0.03307692	2
+Albany	conventional	linear_with_week_effects	2015-12-06	49	1.08000000	1.24714497	-0.05406805	-0.11307692	2
+Albany	conventional	linear_with_week_effects	2015-12-13	50	0.93000000	1.25048817	-0.12741124	-0.19307692	2
+Albany	conventional	linear_with_week_effects	2015-12-20	51	1.35000000	1.25383136	0.09924556	-0.00307692	2
+Albany	conventional	linear_with_week_effects	2015-12-27	52	1.33000000	1.25717456	0.08090237	-0.00807692	2
+Albany	conventional	linear_with_week_effects	2016-01-03	1	1.03000000	1.26051775	-0.04859467	-0.18192308	2
+Albany	conventional	linear_with_week_effects	2016-01-10	2	1.28000000	1.26386095	0.08306213	-0.06692308	2
+Albany	conventional	linear_with_week_effects	2016-01-17	3	1.26000000	1.26720414	0.03471893	-0.04192308	2
+Albany	conventional	linear_with_week_effects	2016-01-24	4	1.22000000	1.27054734	-0.04362426	-0.00692308	2
+Albany	conventional	linear_with_week_effects	2016-01-31	5	1.16000000	1.27389053	-0.11196746	-0.00192308	2
+Albany	conventional	linear_with_week_effects	2016-02-07	6	1.07000000	1.27723373	-0.16031065	-0.04692308	2
+Albany	conventional	linear_with_week_effects	2016-02-14	7	1.13000000	1.28057692	-0.09865385	-0.05192308	2
+Albany	conventional	linear_with_week_effects	2016-02-21	8	1.28000000	1.28392012	-0.02199704	0.01807692	2
+Albany	conventional	linear_with_week_effects	2016-02-28	9	1.26000000	1.28726331	-0.07534024	0.04807692	2
+Albany	conventional	linear_with_week_effects	2016-03-06	10	1.27000000	1.29060651	-0.03368343	0.01307692	2
+Albany	conventional	linear_with_week_effects	2016-03-13	11	1.18000000	1.29394970	-0.06202663	-0.05192308	2
+Albany	conventional	linear_with_week_effects	2016-03-20	12	1.32000000	1.29729290	0.00963018	0.01307692	2
+Albany	conventional	linear_with_week_effects	2016-03-27	13	1.49000000	1.30063609	0.04128698	0.14807692	2
+Albany	conventional	linear_with_week_effects	2016-04-03	14	0.85000000	1.30397929	-0.21205621	-0.24192308	2
+Albany	conventional	linear_with_week_effects	2016-04-10	15	1.46000000	1.30732249	0.07460059	0.07807692	2
+Albany	conventional	linear_with_week_effects	2016-04-17	16	1.22000000	1.31066568	-0.01874260	-0.07192308	2
+Albany	conventional	linear_with_week_effects	2016-04-24	17	1.18000000	1.31400888	-0.02708580	-0.10692308	2
+Albany	conventional	linear_with_week_effects	2016-05-01	18	1.03000000	1.31735207	-0.11542899	-0.17192308	2
+Albany	conventional	linear_with_week_effects	2016-05-08	19	1.27000000	1.32069527	0.03122781	-0.08192308	2
+Albany	conventional	linear_with_week_effects	2016-05-15	20	1.36000000	1.32403846	0.15788462	-0.12192308	2
+Albany	conventional	linear_with_week_effects	2016-05-22	21	1.34000000	1.32738166	0.02454142	-0.01192308	2
+Albany	conventional	linear_with_week_effects	2016-05-29	22	1.49000000	1.33072485	0.11619822	0.04307692	2
+Albany	conventional	linear_with_week_effects	2016-06-05	23	1.47000000	1.33406805	0.02285503	0.11307692	2
+Albany	conventional	linear_with_week_effects	2016-06-12	24	1.38000000	1.33741124	0.09951183	-0.05692308	2
+Albany	conventional	linear_with_week_effects	2016-06-19	25	1.42000000	1.34075444	0.09116864	-0.01192308	2
+Albany	conventional	linear_with_week_effects	2016-06-26	26	1.50000000	1.34409763	0.17782544	-0.02192308	2
+Albany	conventional	linear_with_week_effects	2016-07-03	27	1.42000000	1.34744083	0.12448225	-0.05192308	2
+Albany	conventional	linear_with_week_effects	2016-07-10	28	1.11000000	1.35078402	-0.18386095	-0.05692308	2
+Albany	conventional	linear_with_week_effects	2016-07-17	29	1.31000000	1.35412722	0.01779586	-0.06192308	2
+Albany	conventional	linear_with_week_effects	2016-07-24	30	1.46000000	1.35747041	0.01445266	0.08807692	2
+Albany	conventional	linear_with_week_effects	2016-07-31	31	1.61000000	1.36081361	0.25610947	-0.00692308	2
+Albany	conventional	linear_with_week_effects	2016-08-07	32	1.48000000	1.36415680	0.02276627	0.09307692	2
+Albany	conventional	linear_with_week_effects	2016-08-14	33	1.20000000	1.36750000	-0.01557692	-0.15192308	2
+Albany	conventional	linear_with_week_effects	2016-08-21	34	1.43000000	1.37084320	0.10107988	-0.04192308	2
+Albany	conventional	linear_with_week_effects	2016-08-28	35	1.18000000	1.37418639	-0.16226331	-0.03192308	2
+Albany	conventional	linear_with_week_effects	2016-09-04	36	1.44000000	1.37752959	-0.01560651	0.07807692	2
+Albany	conventional	linear_with_week_effects	2016-09-11	37	1.37000000	1.38087278	0.03105030	-0.04192308	2
+Albany	conventional	linear_with_week_effects	2016-09-18	38	1.39000000	1.38421598	0.06270710	-0.05692308	2
+Albany	conventional	linear_with_week_effects	2016-09-25	39	1.62000000	1.38755917	0.00436391	0.22807692	2
+Albany	conventional	linear_with_week_effects	2016-10-02	40	1.51000000	1.39090237	0.10602071	0.01307692	2
+Albany	conventional	linear_with_week_effects	2016-10-09	41	1.13000000	1.39424556	-0.10232249	-0.16192308	2
+Albany	conventional	linear_with_week_effects	2016-10-16	42	1.40000000	1.39758876	-0.05066568	0.05307692	2
+Albany	conventional	linear_with_week_effects	2016-10-23	43	1.19000000	1.40093195	-0.18400888	-0.02692308	2
+Albany	conventional	linear_with_week_effects	2016-10-30	44	1.46000000	1.40427515	-0.07735207	0.13307692	2
+Albany	conventional	linear_with_week_effects	2016-11-06	45	1.63000000	1.40761834	-0.01569527	0.23807692	2
+Albany	conventional	linear_with_week_effects	2016-11-13	46	1.62000000	1.41096154	-0.01903846	0.22807692	2
+Albany	conventional	linear_with_week_effects	2016-11-20	47	1.56000000	1.41430473	0.08261834	0.06307692	2
+Albany	conventional	linear_with_week_effects	2016-11-27	48	1.52000000	1.41764793	0.06927515	0.03307692	2
+Albany	conventional	linear_with_week_effects	2016-12-04	49	1.48000000	1.42099112	-0.05406805	0.11307692	2
+Albany	conventional	linear_with_week_effects	2016-12-11	50	1.49000000	1.42433432	-0.12741124	0.19307692	2
+Albany	conventional	linear_with_week_effects	2016-12-18	51	1.53000000	1.42767751	0.09924556	0.00307692	2
+Albany	conventional	linear_with_week_effects	2016-12-25	52	1.52000000	1.43102071	0.08090237	0.00807692	2
+Albany	conventional	centered_52_week_average	2015-01-04	1	1.22000000		-0.18682322		1
+Albany	conventional	centered_52_week_average	2015-01-11	2	1.24000000		0.06192678		1
+Albany	conventional	centered_52_week_average	2015-01-18	3	1.17000000		0.04086908		1
+Albany	conventional	centered_52_week_average	2015-01-25	4	1.06000000		-0.00297707		1
+Albany	conventional	centered_52_week_average	2015-02-01	5	0.99000000		-0.06788092		1
+Albany	conventional	centered_52_week_average	2015-02-08	6	0.99000000		-0.16288092		1
+Albany	conventional	centered_52_week_average	2015-02-15	7	1.06000000		-0.10509246		1
+Albany	conventional	centered_52_week_average	2015-02-22	8	1.07000000		0.04529216		1
+Albany	conventional	centered_52_week_average	2015-03-01	9	0.99000000		0.02336908		1
+Albany	conventional	centered_52_week_average	2015-03-08	10	1.07000000		0.02913831		1
+Albany	conventional	centered_52_week_average	2015-03-15	11	1.11000000		-0.06490015		1
+Albany	conventional	centered_52_week_average	2015-03-22	12	1.12000000		0.07365754		1
+Albany	conventional	centered_52_week_average	2015-03-29	13	1.02000000		0.23702293		1
+Albany	conventional	centered_52_week_average	2015-04-05	14	1.16000000		-0.41095784		1
+Albany	conventional	centered_52_week_average	2015-04-12	15	1.13000000		0.19856139		1
+Albany	conventional	centered_52_week_average	2015-04-19	16	1.19000000		-0.04268861		1
+Albany	conventional	centered_52_week_average	2015-04-26	17	1.22000000		-0.08653476		1
+Albany	conventional	centered_52_week_average	2015-05-03	18	1.20000000		-0.24191938		1
+Albany	conventional	centered_52_week_average	2015-05-10	19	1.26000000		-0.01240015		1
+Albany	conventional	centered_52_week_average	2015-05-17	20	1.43000000		0.06529216		1
+Albany	conventional	centered_52_week_average	2015-05-24	21	1.19000000		0.03634985		1
+Albany	conventional	centered_52_week_average	2015-05-31	22	1.23000000		0.18115754		1
+Albany	conventional	centered_52_week_average	2015-06-07	23	1.07000000		0.15500370		1
+Albany	conventional	centered_52_week_average	2015-06-14	24	1.32000000		0.05577293		1
+Albany	conventional	centered_52_week_average	2015-06-21	25	1.27000000		0.08865754		1
+Albany	conventional	centered_52_week_average	2015-06-28	26	1.37000000		0.16509985		1
+Albany	conventional	centered_52_week_average	2015-07-05	27	1.35000000	1.17009615	0.18894601	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-07-12	28	1.05000000	1.16865385	-0.10961169	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-07-19	29	1.26000000	1.16990385	0.09913831	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-07-26	30	1.11000000	1.17230769	-0.05326553	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-08-02	31	1.45000000	1.17548077	0.28356139	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-08-09	32	1.12000000	1.17788462	-0.04884246	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-08-16	33	1.33000000	1.17932692	0.15971524	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-08-23	34	1.34000000	1.18201923	0.16702293	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-08-30	35	1.07000000	1.18663462	-0.10759246	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-09-06	36	1.11000000	1.19115385	-0.07211169	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-09-13	37	1.28000000	1.19375000	0.09529216	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-09-20	38	1.33000000	1.19634615	0.14269601	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-09-27	39	0.99000000	1.20278846	-0.20374630	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-10-04	40	1.31000000	1.20432692	0.11471524	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-10-11	41	1.28000000	1.20451923	0.08452293	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-10-18	42	1.12000000	1.20798077	-0.07893861	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-10-25	43	1.07000000	1.20788462	-0.12884246	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-11-01	44	1.02000000	1.20586538	-0.17682322	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-11-08	45	0.98000000	1.20432692	-0.21528476	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-11-15	46	0.99000000	1.20375000	-0.20470784	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-11-22	47	1.26000000	1.20451923	0.06452293	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-11-29	48	1.28000000	1.20846154	0.08058062	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-12-06	49	1.08000000	1.21480769	-0.12576553	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-12-13	50	0.93000000	1.21923077	-0.28018861	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-12-20	51	1.35000000	1.22125000	0.13779216	-0.00904216	1
+Albany	conventional	centered_52_week_average	2015-12-27	52	1.33000000	1.22394231	0.11509985	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-01-03	1	1.03000000	1.22586538	-0.18682322	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-01-10	2	1.28000000	1.22711538	0.06192678	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-01-17	3	1.26000000	1.22817308	0.04086908	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-01-24	4	1.22000000	1.23201923	-0.00297707	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-01-31	5	1.16000000	1.23692308	-0.06788092	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-02-07	6	1.07000000	1.24192308	-0.16288092	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-02-14	7	1.13000000	1.24413462	-0.10509246	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-02-21	8	1.28000000	1.24375000	0.04529216	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-02-28	9	1.26000000	1.24567308	0.02336908	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-03-06	10	1.27000000	1.24990385	0.02913831	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-03-13	11	1.18000000	1.25394231	-0.06490015	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-03-20	12	1.32000000	1.25538462	0.07365754	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-03-27	13	1.49000000	1.26201923	0.23702293	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-04-03	14	0.85000000	1.27000000	-0.41095784	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-04-10	15	1.46000000	1.27048077	0.19856139	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-04-17	16	1.22000000	1.27173077	-0.04268861	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-04-24	17	1.18000000	1.27557692	-0.08653476	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-05-01	18	1.03000000	1.28096154	-0.24191938	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-05-08	19	1.27000000	1.29144231	-0.01240015	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-05-15	20	1.36000000	1.30375000	0.06529216	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-05-22	21	1.34000000	1.31269231	0.03634985	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-05-29	22	1.49000000	1.31788462	0.18115754	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-06-05	23	1.47000000	1.32403846	0.15500370	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-06-12	24	1.38000000	1.33326923	0.05577293	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-06-19	25	1.42000000	1.34038462	0.08865754	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-06-26	26	1.50000000	1.34394231	0.16509985	-0.00904216	1
+Albany	conventional	centered_52_week_average	2016-07-03	27	1.42000000		0.18894601		1
+Albany	conventional	centered_52_week_average	2016-07-10	28	1.11000000		-0.10961169		1
+Albany	conventional	centered_52_week_average	2016-07-17	29	1.31000000		0.09913831		1
+Albany	conventional	centered_52_week_average	2016-07-24	30	1.46000000		-0.05326553		1
+Albany	conventional	centered_52_week_average	2016-07-31	31	1.61000000		0.28356139		1
+Albany	conventional	centered_52_week_average	2016-08-07	32	1.48000000		-0.04884246		1
+Albany	conventional	centered_52_week_average	2016-08-14	33	1.20000000		0.15971524		1
+Albany	conventional	centered_52_week_average	2016-08-21	34	1.43000000		0.16702293		1
+Albany	conventional	centered_52_week_average	2016-08-28	35	1.18000000		-0.10759246		1
+Albany	conventional	centered_52_week_average	2016-09-04	36	1.44000000		-0.07211169		1
+Albany	conventional	centered_52_week_average	2016-09-11	37	1.37000000		0.09529216		1
+Albany	conventional	centered_52_week_average	2016-09-18	38	1.39000000		0.14269601		1
+Albany	conventional	centered_52_week_average	2016-09-25	39	1.62000000		-0.20374630		1
+Albany	conventional	centered_52_week_average	2016-10-02	40	1.51000000		0.11471524		1
+Albany	conventional	centered_52_week_average	2016-10-09	41	1.13000000		0.08452293		1
+Albany	conventional	centered_52_week_average	2016-10-16	42	1.40000000		-0.07893861		1
+Albany	conventional	centered_52_week_average	2016-10-23	43	1.19000000		-0.12884246		1
+Albany	conventional	centered_52_week_average	2016-10-30	44	1.46000000		-0.17682322		1
+Albany	conventional	centered_52_week_average	2016-11-06	45	1.63000000		-0.21528476		1
+Albany	conventional	centered_52_week_average	2016-11-13	46	1.62000000		-0.20470784		1
+Albany	conventional	centered_52_week_average	2016-11-20	47	1.56000000		0.06452293		1
+Albany	conventional	centered_52_week_average	2016-11-27	48	1.52000000		0.08058062		1
+Albany	conventional	centered_52_week_average	2016-12-04	49	1.48000000		-0.12576553		1
+Albany	conventional	centered_52_week_average	2016-12-11	50	1.49000000		-0.28018861		1
+Albany	conventional	centered_52_week_average	2016-12-18	51	1.53000000		0.13779216		1
+Albany	conventional	centered_52_week_average	2016-12-25	52	1.52000000		0.11509985		1
+Albany	organic	linear_with_week_effects	2015-01-04	1	1.79000000	1.99554364	-0.13381287	-0.07173077	2
+Albany	organic	linear_with_week_effects	2015-01-11	2	1.77000000	1.99201553	-0.10028476	-0.12173077	2
+Albany	organic	linear_with_week_effects	2015-01-18	3	1.93000000	1.98848743	-0.09675666	0.03826923	2
+Albany	organic	linear_with_week_effects	2015-01-25	4	1.89000000	1.98495932	-0.03322855	-0.06173077	2
+Albany	organic	linear_with_week_effects	2015-02-01	5	1.83000000	1.98143121	-0.07970044	-0.07173077	2
+Albany	organic	linear_with_week_effects	2015-02-08	6	1.59000000	1.97790311	-0.18617234	-0.20173077	2
+Albany	organic	linear_with_week_effects	2015-02-15	7	1.81000000	1.97437500	-0.07264423	-0.09173077	2
+Albany	organic	linear_with_week_effects	2015-02-22	8	1.82000000	1.97084689	-0.07411612	-0.07673077	2
+Albany	organic	linear_with_week_effects	2015-03-01	9	1.76000000	1.96731879	-0.10058802	-0.10673077	2
+Albany	organic	linear_with_week_effects	2015-03-08	10	1.79000000	1.96379068	-0.01705991	-0.15673077	2
+Albany	organic	linear_with_week_effects	2015-03-15	11	1.79000000	1.96026257	-0.07853180	-0.09173077	2
+Albany	organic	linear_with_week_effects	2015-03-22	12	1.86000000	1.95673447	-0.05500370	-0.04173077	2
+Albany	organic	linear_with_week_effects	2015-03-29	13	1.93000000	1.95320636	-0.07147559	0.04826923	2
+Albany	organic	linear_with_week_effects	2015-04-05	14	1.93000000	1.94967825	-0.11294749	0.09326923	2
+Albany	organic	linear_with_week_effects	2015-04-12	15	1.76000000	1.94615015	-0.16441938	-0.02173077	2
+Albany	organic	linear_with_week_effects	2015-04-19	16	1.96000000	1.94262204	0.03910873	-0.02173077	2
+Albany	organic	linear_with_week_effects	2015-04-26	17	1.90000000	1.93909393	-0.01236317	-0.02673077	2
+Albany	organic	linear_with_week_effects	2015-05-03	18	2.03000000	1.93556583	0.06116494	0.03326923	2
+Albany	organic	linear_with_week_effects	2015-05-10	19	1.98000000	1.93203772	0.06469305	-0.01673077	2
+Albany	organic	linear_with_week_effects	2015-05-17	20	1.87000000	1.92850962	-0.10677885	0.04826923	2
+Albany	organic	linear_with_week_effects	2015-05-24	21	1.93000000	1.92498151	-0.09325074	0.09826923	2
+Albany	organic	linear_with_week_effects	2015-05-31	22	1.90000000	1.92145340	-0.13472263	0.11326923	2
+Albany	organic	linear_with_week_effects	2015-06-07	23	1.93000000	1.91792530	-0.12619453	0.13826923	2
+Albany	organic	linear_with_week_effects	2015-06-14	24	2.03000000	1.91439719	-0.09266642	0.20826923	2
+Albany	organic	linear_with_week_effects	2015-06-21	25	2.09000000	1.91086908	-0.04913831	0.22826923	2
+Albany	organic	linear_with_week_effects	2015-06-28	26	2.02000000	1.90734098	-0.04061021	0.15326923	2
+Albany	organic	linear_with_week_effects	2015-07-05	27	2.04000000	1.90381287	-0.07708210	0.21326923	2
+Albany	organic	linear_with_week_effects	2015-07-12	28	2.01000000	1.90028476	-0.01355399	0.12326923	2
+Albany	organic	linear_with_week_effects	2015-07-19	29	2.08000000	1.89675666	0.01997411	0.16326923	2
+Albany	organic	linear_with_week_effects	2015-07-26	30	2.01000000	1.89322855	-0.08649778	0.20326923	2
+Albany	organic	linear_with_week_effects	2015-08-02	31	2.00000000	1.88970044	-0.08296967	0.19326923	2
+Albany	organic	linear_with_week_effects	2015-08-09	32	1.88000000	1.88617234	-0.01944157	0.01326923	2
+Albany	organic	linear_with_week_effects	2015-08-16	33	2.00000000	1.88264423	0.06908654	0.04826923	2
+Albany	organic	linear_with_week_effects	2015-08-23	34	1.87000000	1.87911612	-0.01738536	0.00826923	2
+Albany	organic	linear_with_week_effects	2015-08-30	35	1.88000000	1.87558802	-0.01385725	0.01826923	2
+Albany	organic	linear_with_week_effects	2015-09-06	36	1.86000000	1.87205991	0.01467086	-0.02673077	2
+Albany	organic	linear_with_week_effects	2015-09-13	37	1.99000000	1.86853180	0.05819896	0.06326923	2
+Albany	organic	linear_with_week_effects	2015-09-20	38	1.98000000	1.86500370	0.06172707	0.05326923	2
+Albany	organic	linear_with_week_effects	2015-09-27	39	1.98000000	1.86147559	0.06025518	0.05826923	2
+Albany	organic	linear_with_week_effects	2015-10-04	40	1.98000000	1.85794749	0.08878328	0.03326923	2
+Albany	organic	linear_with_week_effects	2015-10-11	41	1.90000000	1.85441938	0.06231139	-0.01673077	2
+Albany	organic	linear_with_week_effects	2015-10-18	42	1.97000000	1.85089127	0.10083950	0.01826923	2
+Albany	organic	linear_with_week_effects	2015-10-25	43	1.83000000	1.84736317	0.08936760	-0.10673077	2
+Albany	organic	linear_with_week_effects	2015-11-01	44	1.88000000	1.84383506	0.16789571	-0.13173077	2
+Albany	organic	linear_with_week_effects	2015-11-08	45	1.88000000	1.84030695	0.15642382	-0.11673077	2
+Albany	organic	linear_with_week_effects	2015-11-15	46	1.89000000	1.83677885	0.19995192	-0.14673077	2
+Albany	organic	linear_with_week_effects	2015-11-22	47	1.94000000	1.83325074	0.19348003	-0.08673077	2
+Albany	organic	linear_with_week_effects	2015-11-29	48	1.94000000	1.82972263	0.21700814	-0.10673077	2
+Albany	organic	linear_with_week_effects	2015-12-06	49	1.84000000	1.82619453	0.17053624	-0.15673077	2
+Albany	organic	linear_with_week_effects	2015-12-13	50	1.85000000	1.82266642	0.14406435	-0.11673077	2
+Albany	organic	linear_with_week_effects	2015-12-20	51	1.89000000	1.81913831	0.14759246	-0.07673077	2
+Albany	organic	linear_with_week_effects	2015-12-27	52	1.83000000	1.81561021	0.15612056	-0.14173077	2
+Albany	organic	linear_with_week_effects	2016-01-03	1	1.75000000	1.81208210	-0.13381287	0.07173077	2
+Albany	organic	linear_with_week_effects	2016-01-10	2	1.83000000	1.80855399	-0.10028476	0.12173077	2
+Albany	organic	linear_with_week_effects	2016-01-17	3	1.67000000	1.80502589	-0.09675666	-0.03826923	2
+Albany	organic	linear_with_week_effects	2016-01-24	4	1.83000000	1.80149778	-0.03322855	0.06173077	2
+Albany	organic	linear_with_week_effects	2016-01-31	5	1.79000000	1.79796967	-0.07970044	0.07173077	2
+Albany	organic	linear_with_week_effects	2016-02-07	6	1.81000000	1.79444157	-0.18617234	0.20173077	2
+Albany	organic	linear_with_week_effects	2016-02-14	7	1.81000000	1.79091346	-0.07264423	0.09173077	2
+Albany	organic	linear_with_week_effects	2016-02-21	8	1.79000000	1.78738536	-0.07411612	0.07673077	2
+Albany	organic	linear_with_week_effects	2016-02-28	9	1.79000000	1.78385725	-0.10058802	0.10673077	2
+Albany	organic	linear_with_week_effects	2016-03-06	10	1.92000000	1.78032914	-0.01705991	0.15673077	2
+Albany	organic	linear_with_week_effects	2016-03-13	11	1.79000000	1.77680104	-0.07853180	0.09173077	2
+Albany	organic	linear_with_week_effects	2016-03-20	12	1.76000000	1.77327293	-0.05500370	0.04173077	2
+Albany	organic	linear_with_week_effects	2016-03-27	13	1.65000000	1.76974482	-0.07147559	-0.04826923	2
+Albany	organic	linear_with_week_effects	2016-04-03	14	1.56000000	1.76621672	-0.11294749	-0.09326923	2
+Albany	organic	linear_with_week_effects	2016-04-10	15	1.62000000	1.76268861	-0.16441938	0.02173077	2
+Albany	organic	linear_with_week_effects	2016-04-17	16	1.82000000	1.75916050	0.03910873	0.02173077	2
+Albany	organic	linear_with_week_effects	2016-04-24	17	1.77000000	1.75563240	-0.01236317	0.02673077	2
+Albany	organic	linear_with_week_effects	2016-05-01	18	1.78000000	1.75210429	0.06116494	-0.03326923	2
+Albany	organic	linear_with_week_effects	2016-05-08	19	1.83000000	1.74857618	0.06469305	0.01673077	2
+Albany	organic	linear_with_week_effects	2016-05-15	20	1.59000000	1.74504808	-0.10677885	-0.04826923	2
+Albany	organic	linear_with_week_effects	2016-05-22	21	1.55000000	1.74151997	-0.09325074	-0.09826923	2
+Albany	organic	linear_with_week_effects	2016-05-29	22	1.49000000	1.73799186	-0.13472263	-0.11326923	2
+Albany	organic	linear_with_week_effects	2016-06-05	23	1.47000000	1.73446376	-0.12619453	-0.13826923	2
+Albany	organic	linear_with_week_effects	2016-06-12	24	1.43000000	1.73093565	-0.09266642	-0.20826923	2
+Albany	organic	linear_with_week_effects	2016-06-19	25	1.45000000	1.72740754	-0.04913831	-0.22826923	2
+Albany	organic	linear_with_week_effects	2016-06-26	26	1.53000000	1.72387944	-0.04061021	-0.15326923	2
+Albany	organic	linear_with_week_effects	2016-07-03	27	1.43000000	1.72035133	-0.07708210	-0.21326923	2
+Albany	organic	linear_with_week_effects	2016-07-10	28	1.58000000	1.71682322	-0.01355399	-0.12326923	2
+Albany	organic	linear_with_week_effects	2016-07-17	29	1.57000000	1.71329512	0.01997411	-0.16326923	2
+Albany	organic	linear_with_week_effects	2016-07-24	30	1.42000000	1.70976701	-0.08649778	-0.20326923	2
+Albany	organic	linear_with_week_effects	2016-07-31	31	1.43000000	1.70623891	-0.08296967	-0.19326923	2
+Albany	organic	linear_with_week_effects	2016-08-07	32	1.67000000	1.70271080	-0.01944157	-0.01326923	2
+Albany	organic	linear_with_week_effects	2016-08-14	33	1.72000000	1.69918269	0.06908654	-0.04826923	2
+Albany	organic	linear_with_week_effects	2016-08-21	34	1.67000000	1.69565459	-0.01738536	-0.00826923	2
+Albany	organic	linear_with_week_effects	2016-08-28	35	1.66000000	1.69212648	-0.01385725	-0.01826923	2
+Albany	organic	linear_with_week_effects	2016-09-04	36	1.73000000	1.68859837	0.01467086	0.02673077	2
+Albany	organic	linear_with_week_effects	2016-09-11	37	1.68000000	1.68507027	0.05819896	-0.06326923	2
+Albany	organic	linear_with_week_effects	2016-09-18	38	1.69000000	1.68154216	0.06172707	-0.05326923	2
+Albany	organic	linear_with_week_effects	2016-09-25	39	1.68000000	1.67801405	0.06025518	-0.05826923	2
+Albany	organic	linear_with_week_effects	2016-10-02	40	1.73000000	1.67448595	0.08878328	-0.03326923	2
+Albany	organic	linear_with_week_effects	2016-10-09	41	1.75000000	1.67095784	0.06231139	0.01673077	2
+Albany	organic	linear_with_week_effects	2016-10-16	42	1.75000000	1.66742973	0.10083950	-0.01826923	2
+Albany	organic	linear_with_week_effects	2016-10-23	43	1.86000000	1.66390163	0.08936760	0.10673077	2
+Albany	organic	linear_with_week_effects	2016-10-30	44	1.96000000	1.66037352	0.16789571	0.13173077	2
+Albany	organic	linear_with_week_effects	2016-11-06	45	1.93000000	1.65684541	0.15642382	0.11673077	2
+Albany	organic	linear_with_week_effects	2016-11-13	46	2.00000000	1.65331731	0.19995192	0.14673077	2
+Albany	organic	linear_with_week_effects	2016-11-20	47	1.93000000	1.64978920	0.19348003	0.08673077	2
+Albany	organic	linear_with_week_effects	2016-11-27	48	1.97000000	1.64626109	0.21700814	0.10673077	2
+Albany	organic	linear_with_week_effects	2016-12-04	49	1.97000000	1.64273299	0.17053624	0.15673077	2
+Albany	organic	linear_with_week_effects	2016-12-11	50	1.90000000	1.63920488	0.14406435	0.11673077	2
+Albany	organic	linear_with_week_effects	2016-12-18	51	1.86000000	1.63567678	0.14759246	0.07673077	2
+Albany	organic	linear_with_week_effects	2016-12-25	52	1.93000000	1.63214867	0.15612056	0.14173077	2
+Albany	organic	centered_52_week_average	2015-01-04	1	1.79000000		-0.05877959		1
+Albany	organic	centered_52_week_average	2015-01-11	2	1.77000000		0.03122041		1
+Albany	organic	centered_52_week_average	2015-01-18	3	1.93000000		-0.11974112		1
+Albany	organic	centered_52_week_average	2015-01-25	4	1.89000000		0.05083580		1
+Albany	organic	centered_52_week_average	2015-02-01	5	1.83000000		0.02198964		1
+Albany	organic	centered_52_week_average	2015-02-08	6	1.59000000		0.04948964		1
+Albany	organic	centered_52_week_average	2015-02-15	7	1.81000000		0.05420118		1
+Albany	organic	centered_52_week_average	2015-02-22	8	1.82000000		0.03881657		1
+Albany	organic	centered_52_week_average	2015-03-01	9	1.76000000		0.04285503		1
+Albany	organic	centered_52_week_average	2015-03-08	10	1.79000000		0.17622041		1
+Albany	organic	centered_52_week_average	2015-03-15	11	1.79000000		0.05045118		1
+Albany	organic	centered_52_week_average	2015-03-22	12	1.86000000		0.02622041		1
+Albany	organic	centered_52_week_average	2015-03-29	13	1.93000000		-0.07810651		1
+Albany	organic	centered_52_week_average	2015-04-05	14	1.93000000		-0.16281805		1
+Albany	organic	centered_52_week_average	2015-04-12	15	1.76000000		-0.09897189		1
+Albany	organic	centered_52_week_average	2015-04-19	16	1.96000000		0.10458580		1
+Albany	organic	centered_52_week_average	2015-04-26	17	1.90000000		0.05641272		1
+Albany	organic	centered_52_week_average	2015-05-03	18	2.03000000		0.06535503		1
+Albany	organic	centered_52_week_average	2015-05-10	19	1.98000000		0.11410503		1
+Albany	organic	centered_52_week_average	2015-05-17	20	1.87000000		-0.12743343		1
+Albany	organic	centered_52_week_average	2015-05-24	21	1.93000000		-0.16839497		1
+Albany	organic	centered_52_week_average	2015-05-31	22	1.90000000		-0.22858728		1
+Albany	organic	centered_52_week_average	2015-06-07	23	1.93000000		-0.25012574		1
+Albany	organic	centered_52_week_average	2015-06-14	24	2.03000000		-0.29185651		1
+Albany	organic	centered_52_week_average	2015-06-21	25	2.09000000		-0.27204882		1
+Albany	organic	centered_52_week_average	2015-06-28	26	2.02000000		-0.19272189		1
+Albany	organic	centered_52_week_average	2015-07-05	27	2.04000000	1.90519231	0.13323964	0.00156805	1
+Albany	organic	centered_52_week_average	2015-07-12	28	2.01000000	1.90538462	0.10304734	0.00156805	1
+Albany	organic	centered_52_week_average	2015-07-19	29	2.08000000	1.90346154	0.17497041	0.00156805	1
+Albany	organic	centered_52_week_average	2015-07-26	30	2.01000000	1.90038462	0.10804734	0.00156805	1
+Albany	organic	centered_52_week_average	2015-08-02	31	2.00000000	1.89942308	0.09900888	0.00156805	1
+Albany	organic	centered_52_week_average	2015-08-09	32	1.88000000	1.90115385	-0.02272189	0.00156805	1
+Albany	organic	centered_52_week_average	2015-08-16	33	2.00000000	1.90326923	0.09516272	0.00156805	1
+Albany	organic	centered_52_week_average	2015-08-23	34	1.87000000	1.90298077	-0.03454882	0.00156805	1
+Albany	organic	centered_52_week_average	2015-08-30	35	1.88000000	1.90298077	-0.02454882	0.00156805	1
+Albany	organic	centered_52_week_average	2015-09-06	36	1.86000000	1.90451923	-0.04608728	0.00156805	1
+Albany	organic	centered_52_week_average	2015-09-13	37	1.99000000	1.90576923	0.08266272	0.00156805	1
+Albany	organic	centered_52_week_average	2015-09-20	38	1.98000000	1.90480769	0.07362426	0.00156805	1
+Albany	organic	centered_52_week_average	2015-09-27	39	1.98000000	1.90115385	0.07727811	0.00156805	1
+Albany	organic	centered_52_week_average	2015-10-04	40	1.98000000	1.89490385	0.08352811	0.00156805	1
+Albany	organic	centered_52_week_average	2015-10-11	41	1.90000000	1.89000000	0.00843195	0.00156805	1
+Albany	organic	centered_52_week_average	2015-10-18	42	1.97000000	1.88730769	0.08112426	0.00156805	1
+Albany	organic	centered_52_week_average	2015-10-25	43	1.83000000	1.88471154	-0.05627959	0.00156805	1
+Albany	organic	centered_52_week_average	2015-11-01	44	1.88000000	1.88105769	-0.00262574	0.00156805	1
+Albany	organic	centered_52_week_average	2015-11-08	45	1.88000000	1.87721154	0.00122041	0.00156805	1
+Albany	organic	centered_52_week_average	2015-11-15	46	1.89000000	1.87307692	0.01535503	0.00156805	1
+Albany	organic	centered_52_week_average	2015-11-22	47	1.94000000	1.86673077	0.07170118	0.00156805	1
+Albany	organic	centered_52_week_average	2015-11-29	48	1.94000000	1.85913462	0.07929734	0.00156805	1
+Albany	organic	centered_52_week_average	2015-12-06	49	1.84000000	1.85076923	-0.01233728	0.00156805	1
+Albany	organic	centered_52_week_average	2015-12-13	50	1.85000000	1.84057692	0.00785503	0.00156805	1
+Albany	organic	centered_52_week_average	2015-12-20	51	1.89000000	1.82865385	0.05977811	0.00156805	1
+Albany	organic	centered_52_week_average	2015-12-27	52	1.83000000	1.81778846	0.01064349	0.00156805	1
+Albany	organic	centered_52_week_average	2016-01-03	1	1.75000000	1.80721154	-0.05877959	0.00156805	1
+Albany	organic	centered_52_week_average	2016-01-10	2	1.83000000	1.79721154	0.03122041	0.00156805	1
+Albany	organic	centered_52_week_average	2016-01-17	3	1.67000000	1.78817308	-0.11974112	0.00156805	1
+Albany	organic	centered_52_week_average	2016-01-24	4	1.83000000	1.77759615	0.05083580	0.00156805	1
+Albany	organic	centered_52_week_average	2016-01-31	5	1.79000000	1.76644231	0.02198964	0.00156805	1
+Albany	organic	centered_52_week_average	2016-02-07	6	1.81000000	1.75894231	0.04948964	0.00156805	1
+Albany	organic	centered_52_week_average	2016-02-14	7	1.81000000	1.75423077	0.05420118	0.00156805	1
+Albany	organic	centered_52_week_average	2016-02-21	8	1.79000000	1.74961538	0.03881657	0.00156805	1
+Albany	organic	centered_52_week_average	2016-02-28	9	1.79000000	1.74557692	0.04285503	0.00156805	1
+Albany	organic	centered_52_week_average	2016-03-06	10	1.92000000	1.74221154	0.17622041	0.00156805	1
+Albany	organic	centered_52_week_average	2016-03-13	11	1.79000000	1.73798077	0.05045118	0.00156805	1
+Albany	organic	centered_52_week_average	2016-03-20	12	1.76000000	1.73221154	0.02622041	0.00156805	1
+Albany	organic	centered_52_week_average	2016-03-27	13	1.65000000	1.72653846	-0.07810651	0.00156805	1
+Albany	organic	centered_52_week_average	2016-04-03	14	1.56000000	1.72125000	-0.16281805	0.00156805	1
+Albany	organic	centered_52_week_average	2016-04-10	15	1.62000000	1.71740385	-0.09897189	0.00156805	1
+Albany	organic	centered_52_week_average	2016-04-17	16	1.82000000	1.71384615	0.10458580	0.00156805	1
+Albany	organic	centered_52_week_average	2016-04-24	17	1.77000000	1.71201923	0.05641272	0.00156805	1
+Albany	organic	centered_52_week_average	2016-05-01	18	1.78000000	1.71307692	0.06535503	0.00156805	1
+Albany	organic	centered_52_week_average	2016-05-08	19	1.83000000	1.71432692	0.11410503	0.00156805	1
+Albany	organic	centered_52_week_average	2016-05-15	20	1.59000000	1.71586538	-0.12743343	0.00156805	1
+Albany	organic	centered_52_week_average	2016-05-22	21	1.55000000	1.71682692	-0.16839497	0.00156805	1
+Albany	organic	centered_52_week_average	2016-05-29	22	1.49000000	1.71701923	-0.22858728	0.00156805	1
+Albany	organic	centered_52_week_average	2016-06-05	23	1.47000000	1.71855769	-0.25012574	0.00156805	1
+Albany	organic	centered_52_week_average	2016-06-12	24	1.43000000	1.72028846	-0.29185651	0.00156805	1
+Albany	organic	centered_52_week_average	2016-06-19	25	1.45000000	1.72048077	-0.27204882	0.00156805	1
+Albany	organic	centered_52_week_average	2016-06-26	26	1.53000000	1.72115385	-0.19272189	0.00156805	1
+Albany	organic	centered_52_week_average	2016-07-03	27	1.43000000		0.13323964		1
+Albany	organic	centered_52_week_average	2016-07-10	28	1.58000000		0.10304734		1
+Albany	organic	centered_52_week_average	2016-07-17	29	1.57000000		0.17497041		1
+Albany	organic	centered_52_week_average	2016-07-24	30	1.42000000		0.10804734		1
+Albany	organic	centered_52_week_average	2016-07-31	31	1.43000000		0.09900888		1
+Albany	organic	centered_52_week_average	2016-08-07	32	1.67000000		-0.02272189		1
+Albany	organic	centered_52_week_average	2016-08-14	33	1.72000000		0.09516272		1
+Albany	organic	centered_52_week_average	2016-08-21	34	1.67000000		-0.03454882		1
+Albany	organic	centered_52_week_average	2016-08-28	35	1.66000000		-0.02454882		1
+Albany	organic	centered_52_week_average	2016-09-04	36	1.73000000		-0.04608728		1
+Albany	organic	centered_52_week_average	2016-09-11	37	1.68000000		0.08266272		1
+Albany	organic	centered_52_week_average	2016-09-18	38	1.69000000		0.07362426		1
+Albany	organic	centered_52_week_average	2016-09-25	39	1.68000000		0.07727811		1
+Albany	organic	centered_52_week_average	2016-10-02	40	1.73000000		0.08352811		1
+Albany	organic	centered_52_week_average	2016-10-09	41	1.75000000		0.00843195		1
+Albany	organic	centered_52_week_average	2016-10-16	42	1.75000000		0.08112426		1
+Albany	organic	centered_52_week_average	2016-10-23	43	1.86000000		-0.05627959		1
+Albany	organic	centered_52_week_average	2016-10-30	44	1.96000000		-0.00262574		1
+Albany	organic	centered_52_week_average	2016-11-06	45	1.93000000		0.00122041		1
+Albany	organic	centered_52_week_average	2016-11-13	46	2.00000000		0.01535503		1
+Albany	organic	centered_52_week_average	2016-11-20	47	1.93000000		0.07170118		1
+Albany	organic	centered_52_week_average	2016-11-27	48	1.97000000		0.07929734		1
+Albany	organic	centered_52_week_average	2016-12-04	49	1.97000000		-0.01233728		1
+Albany	organic	centered_52_week_average	2016-12-11	50	1.90000000		0.00785503		1
+Albany	organic	centered_52_week_average	2016-12-18	51	1.86000000		0.05977811		1
+Albany	organic	centered_52_week_average	2016-12-25	52	1.93000000		0.01064349		1
+TotalUS	conventional	linear_with_week_effects	2015-01-04	1	0.95000000	0.99571376	-0.10782914	0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2015-01-11	2	1.01000000	0.99637204	-0.04348743	0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2015-01-18	3	1.03000000	0.99703033	-0.02914571	0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2015-01-25	4	1.04000000	0.99768861	-0.01980399	0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2015-02-01	5	0.89000000	0.99834689	-0.10546228	-0.00288462	2
+TotalUS	conventional	linear_with_week_effects	2015-02-08	6	0.95000000	0.99900518	-0.16112056	0.11211538	2
+TotalUS	conventional	linear_with_week_effects	2015-02-15	7	1.03000000	0.99966346	-0.06177885	0.09211538	2
+TotalUS	conventional	linear_with_week_effects	2015-02-22	8	1.02000000	1.00032175	-0.03743713	0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2015-03-01	9	0.97000000	1.00098003	-0.07809541	0.04711538	2
+TotalUS	conventional	linear_with_week_effects	2015-03-08	10	1.02000000	1.00163831	-0.03375370	0.05211538	2
+TotalUS	conventional	linear_with_week_effects	2015-03-15	11	1.04000000	1.00229660	-0.03441198	0.07211538	2
+TotalUS	conventional	linear_with_week_effects	2015-03-22	12	1.01000000	1.00295488	-0.05007027	0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2015-03-29	13	1.04000000	1.00361317	-0.03072855	0.06711538	2
+TotalUS	conventional	linear_with_week_effects	2015-04-05	14	1.06000000	1.00427145	-0.02138683	0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2015-04-12	15	1.02000000	1.00492973	-0.06204512	0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2015-04-19	16	1.03000000	1.00558802	-0.05770340	0.08211538	2
+TotalUS	conventional	linear_with_week_effects	2015-04-26	17	1.07000000	1.00624630	-0.05336169	0.11711538	2
+TotalUS	conventional	linear_with_week_effects	2015-05-03	18	0.96000000	1.00690459	-0.12401997	0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2015-05-10	19	1.02000000	1.00756287	-0.10467825	0.11711538	2
+TotalUS	conventional	linear_with_week_effects	2015-05-17	20	1.06000000	1.00822115	-0.05033654	0.10211538	2
+TotalUS	conventional	linear_with_week_effects	2015-05-24	21	1.04000000	1.00887944	-0.04099482	0.07211538	2
+TotalUS	conventional	linear_with_week_effects	2015-05-31	22	1.03000000	1.00953772	-0.04165311	0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2015-06-07	23	1.00000000	1.01019601	-0.04231139	0.03211538	2
+TotalUS	conventional	linear_with_week_effects	2015-06-14	24	0.98000000	1.01085429	-0.01796967	-0.01288462	2
+TotalUS	conventional	linear_with_week_effects	2015-06-21	25	1.02000000	1.01151257	-0.00862796	0.01711538	2
+TotalUS	conventional	linear_with_week_effects	2015-06-28	26	1.06000000	1.01217086	0.02071376	0.02711538	2
+TotalUS	conventional	linear_with_week_effects	2015-07-05	27	1.04000000	1.01282914	0.02005547	0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2015-07-12	28	1.07000000	1.01348743	0.05439719	0.00211538	2
+TotalUS	conventional	linear_with_week_effects	2015-07-19	29	1.07000000	1.01414571	0.07873891	-0.02288462	2
+TotalUS	conventional	linear_with_week_effects	2015-07-26	30	1.07000000	1.01480399	0.10308062	-0.04788462	2
+TotalUS	conventional	linear_with_week_effects	2015-08-02	31	1.09000000	1.01546228	0.12742234	-0.05288462	2
+TotalUS	conventional	linear_with_week_effects	2015-08-09	32	1.05000000	1.01612056	0.06676405	-0.03288462	2
+TotalUS	conventional	linear_with_week_effects	2015-08-16	33	1.05000000	1.01677885	0.05110577	-0.01788462	2
+TotalUS	conventional	linear_with_week_effects	2015-08-23	34	1.08000000	1.01743713	0.05544749	0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2015-08-30	35	1.07000000	1.01809541	0.04478920	0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2015-09-06	36	1.02000000	1.01875370	-0.00586908	0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2015-09-13	37	1.03000000	1.01941198	0.01847263	-0.00788462	2
+TotalUS	conventional	linear_with_week_effects	2015-09-20	38	1.02000000	1.02007027	0.04781435	-0.04788462	2
+TotalUS	conventional	linear_with_week_effects	2015-09-27	39	1.03000000	1.02072855	0.08715607	-0.07788462	2
+TotalUS	conventional	linear_with_week_effects	2015-10-04	40	1.02000000	1.02138683	0.08649778	-0.08788462	2
+TotalUS	conventional	linear_with_week_effects	2015-10-11	41	1.00000000	1.02204512	0.09583950	-0.11788462	2
+TotalUS	conventional	linear_with_week_effects	2015-10-18	42	0.99000000	1.02270340	0.10518121	-0.13788462	2
+TotalUS	conventional	linear_with_week_effects	2015-10-25	43	1.04000000	1.02336169	0.14952293	-0.13288462	2
+TotalUS	conventional	linear_with_week_effects	2015-11-01	44	0.97000000	1.02401997	0.15886464	-0.21288462	2
+TotalUS	conventional	linear_with_week_effects	2015-11-08	45	0.97000000	1.02467825	0.16320636	-0.21788462	2
+TotalUS	conventional	linear_with_week_effects	2015-11-15	46	0.92000000	1.02533654	0.09754808	-0.20288462	2
+TotalUS	conventional	linear_with_week_effects	2015-11-22	47	0.96000000	1.02599482	0.07188979	-0.13788462	2
+TotalUS	conventional	linear_with_week_effects	2015-11-29	48	0.99000000	1.02665311	0.05623151	-0.09288462	2
+TotalUS	conventional	linear_with_week_effects	2015-12-06	49	0.89000000	1.02731139	-0.09942678	-0.03788462	2
+TotalUS	conventional	linear_with_week_effects	2015-12-13	50	0.93000000	1.02796967	-0.09008506	-0.00788462	2
+TotalUS	conventional	linear_with_week_effects	2015-12-20	51	0.98000000	1.02862796	-0.07574334	0.02711538	2
+TotalUS	conventional	linear_with_week_effects	2015-12-27	52	0.95000000	1.02928624	-0.07140163	-0.00788462	2
+TotalUS	conventional	linear_with_week_effects	2016-01-03	1	0.86000000	1.02994453	-0.10782914	-0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2016-01-10	2	0.93000000	1.03060281	-0.04348743	-0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2016-01-17	3	0.94000000	1.03126109	-0.02914571	-0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2016-01-24	4	0.95000000	1.03191938	-0.01980399	-0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2016-01-31	5	0.93000000	1.03257766	-0.10546228	0.00288462	2
+TotalUS	conventional	linear_with_week_effects	2016-02-07	6	0.76000000	1.03323595	-0.16112056	-0.11211538	2
+TotalUS	conventional	linear_with_week_effects	2016-02-14	7	0.88000000	1.03389423	-0.06177885	-0.09211538	2
+TotalUS	conventional	linear_with_week_effects	2016-02-21	8	0.94000000	1.03455251	-0.03743713	-0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2016-02-28	9	0.91000000	1.03521080	-0.07809541	-0.04711538	2
+TotalUS	conventional	linear_with_week_effects	2016-03-06	10	0.95000000	1.03586908	-0.03375370	-0.05211538	2
+TotalUS	conventional	linear_with_week_effects	2016-03-13	11	0.93000000	1.03652737	-0.03441198	-0.07211538	2
+TotalUS	conventional	linear_with_week_effects	2016-03-20	12	0.93000000	1.03718565	-0.05007027	-0.05711538	2
+TotalUS	conventional	linear_with_week_effects	2016-03-27	13	0.94000000	1.03784393	-0.03072855	-0.06711538	2
+TotalUS	conventional	linear_with_week_effects	2016-04-03	14	0.94000000	1.03850222	-0.02138683	-0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2016-04-10	15	0.90000000	1.03916050	-0.06204512	-0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2016-04-17	16	0.90000000	1.03981879	-0.05770340	-0.08211538	2
+TotalUS	conventional	linear_with_week_effects	2016-04-24	17	0.87000000	1.04047707	-0.05336169	-0.11711538	2
+TotalUS	conventional	linear_with_week_effects	2016-05-01	18	0.84000000	1.04113536	-0.12401997	-0.07711538	2
+TotalUS	conventional	linear_with_week_effects	2016-05-08	19	0.82000000	1.04179364	-0.10467825	-0.11711538	2
+TotalUS	conventional	linear_with_week_effects	2016-05-15	20	0.89000000	1.04245192	-0.05033654	-0.10211538	2
+TotalUS	conventional	linear_with_week_effects	2016-05-22	21	0.93000000	1.04311021	-0.04099482	-0.07211538	2
+TotalUS	conventional	linear_with_week_effects	2016-05-29	22	0.94000000	1.04376849	-0.04165311	-0.06211538	2
+TotalUS	conventional	linear_with_week_effects	2016-06-05	23	0.97000000	1.04442678	-0.04231139	-0.03211538	2
+TotalUS	conventional	linear_with_week_effects	2016-06-12	24	1.04000000	1.04508506	-0.01796967	0.01288462	2
+TotalUS	conventional	linear_with_week_effects	2016-06-19	25	1.02000000	1.04574334	-0.00862796	-0.01711538	2
+TotalUS	conventional	linear_with_week_effects	2016-06-26	26	1.04000000	1.04640163	0.02071376	-0.02711538	2
+TotalUS	conventional	linear_with_week_effects	2016-07-03	27	1.06000000	1.04705991	0.02005547	-0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2016-07-10	28	1.10000000	1.04771820	0.05439719	-0.00211538	2
+TotalUS	conventional	linear_with_week_effects	2016-07-17	29	1.15000000	1.04837648	0.07873891	0.02288462	2
+TotalUS	conventional	linear_with_week_effects	2016-07-24	30	1.20000000	1.04903476	0.10308062	0.04788462	2
+TotalUS	conventional	linear_with_week_effects	2016-07-31	31	1.23000000	1.04969305	0.12742234	0.05288462	2
+TotalUS	conventional	linear_with_week_effects	2016-08-07	32	1.15000000	1.05035133	0.06676405	0.03288462	2
+TotalUS	conventional	linear_with_week_effects	2016-08-14	33	1.12000000	1.05100962	0.05110577	0.01788462	2
+TotalUS	conventional	linear_with_week_effects	2016-08-21	34	1.10000000	1.05166790	0.05544749	-0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2016-08-28	35	1.09000000	1.05232618	0.04478920	-0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2016-09-04	36	1.04000000	1.05298447	-0.00586908	-0.00711538	2
+TotalUS	conventional	linear_with_week_effects	2016-09-11	37	1.08000000	1.05364275	0.01847263	0.00788462	2
+TotalUS	conventional	linear_with_week_effects	2016-09-18	38	1.15000000	1.05430104	0.04781435	0.04788462	2
+TotalUS	conventional	linear_with_week_effects	2016-09-25	39	1.22000000	1.05495932	0.08715607	0.07788462	2
+TotalUS	conventional	linear_with_week_effects	2016-10-02	40	1.23000000	1.05561760	0.08649778	0.08788462	2
+TotalUS	conventional	linear_with_week_effects	2016-10-09	41	1.27000000	1.05627589	0.09583950	0.11788462	2
+TotalUS	conventional	linear_with_week_effects	2016-10-16	42	1.30000000	1.05693417	0.10518121	0.13788462	2
+TotalUS	conventional	linear_with_week_effects	2016-10-23	43	1.34000000	1.05759246	0.14952293	0.13288462	2
+TotalUS	conventional	linear_with_week_effects	2016-10-30	44	1.43000000	1.05825074	0.15886464	0.21288462	2
+TotalUS	conventional	linear_with_week_effects	2016-11-06	45	1.44000000	1.05890902	0.16320636	0.21788462	2
+TotalUS	conventional	linear_with_week_effects	2016-11-13	46	1.36000000	1.05956731	0.09754808	0.20288462	2
+TotalUS	conventional	linear_with_week_effects	2016-11-20	47	1.27000000	1.06022559	0.07188979	0.13788462	2
+TotalUS	conventional	linear_with_week_effects	2016-11-27	48	1.21000000	1.06088388	0.05623151	0.09288462	2
+TotalUS	conventional	linear_with_week_effects	2016-12-04	49	1.00000000	1.06154216	-0.09942678	0.03788462	2
+TotalUS	conventional	linear_with_week_effects	2016-12-11	50	0.98000000	1.06220044	-0.09008506	0.00788462	2
+TotalUS	conventional	linear_with_week_effects	2016-12-18	51	0.96000000	1.06285873	-0.07574334	-0.02711538	2
+TotalUS	conventional	linear_with_week_effects	2016-12-25	52	1.00000000	1.06351701	-0.07140163	0.00788462	2
+TotalUS	conventional	centered_52_week_average	2015-01-04	1	0.95000000		-0.07936391		1
+TotalUS	conventional	centered_52_week_average	2015-01-11	2	1.01000000		-0.00984467		1
+TotalUS	conventional	centered_52_week_average	2015-01-18	3	1.03000000		-0.00090237		1
+TotalUS	conventional	centered_52_week_average	2015-01-25	4	1.04000000		0.00707840		1
+TotalUS	conventional	centered_52_week_average	2015-02-01	5	0.89000000		-0.01551775		1
+TotalUS	conventional	centered_52_week_average	2015-02-08	6	0.95000000		-0.18782544		1
+TotalUS	conventional	centered_52_week_average	2015-02-15	7	1.03000000		-0.06946006		1
+TotalUS	conventional	centered_52_week_average	2015-02-22	8	1.02000000		-0.01032544		1
+TotalUS	conventional	centered_52_week_average	2015-03-01	9	0.97000000		-0.04071006		1
+TotalUS	conventional	centered_52_week_average	2015-03-08	10	1.02000000		-0.00109467		1
+TotalUS	conventional	centered_52_week_average	2015-03-15	11	1.04000000		-0.02176775		1
+TotalUS	conventional	centered_52_week_average	2015-03-22	12	1.01000000		-0.02349852		1
+TotalUS	conventional	centered_52_week_average	2015-03-29	13	1.04000000		-0.01657544		1
+TotalUS	conventional	centered_52_week_average	2015-04-05	14	1.06000000		-0.02042160		1
+TotalUS	conventional	centered_52_week_average	2015-04-12	15	1.02000000		-0.06503698		1
+TotalUS	conventional	centered_52_week_average	2015-04-19	16	1.03000000		-0.07061391		1
+TotalUS	conventional	centered_52_week_average	2015-04-26	17	1.07000000		-0.10647929		1
+TotalUS	conventional	centered_52_week_average	2015-05-03	18	0.96000000		-0.14378698		1
+TotalUS	conventional	centered_52_week_average	2015-05-10	19	1.02000000		-0.17272929		1
+TotalUS	conventional	centered_52_week_average	2015-05-17	20	1.06000000		-0.11147929		1
+TotalUS	conventional	centered_52_week_average	2015-05-24	21	1.04000000		-0.07869083		1
+TotalUS	conventional	centered_52_week_average	2015-05-31	22	1.03000000		-0.07378698		1
+TotalUS	conventional	centered_52_week_average	2015-06-07	23	1.00000000		-0.04696006		1
+TotalUS	conventional	centered_52_week_average	2015-06-14	24	0.98000000		0.02150148		1
+TotalUS	conventional	centered_52_week_average	2015-06-21	25	1.02000000		0.00121302		1
+TotalUS	conventional	centered_52_week_average	2015-06-28	26	1.06000000		0.02092456		1
+TotalUS	conventional	centered_52_week_average	2015-07-05	27	1.04000000	1.01163462	0.05553994	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-07-12	28	1.07000000	1.01000000	0.08717456	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-07-19	29	1.07000000	1.00836538	0.08880917	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-07-26	30	1.07000000	1.00663462	0.09053994	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-08-02	31	1.09000000	1.00615385	0.11102071	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-08-09	32	1.05000000	1.00471154	0.07246302	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-08-16	33	1.05000000	1.00144231	0.07573225	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-08-23	34	1.08000000	0.99923077	0.10794379	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-08-30	35	1.07000000	0.99788462	0.09928994	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-09-06	36	1.02000000	0.99663462	0.05053994	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-09-13	37	1.03000000	0.99490385	0.06227071	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-09-20	38	1.02000000	0.99307692	0.05409763	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-09-27	39	1.03000000	0.99134615	0.06582840	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-10-04	40	1.02000000	0.98923077	0.05794379	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-10-11	41	1.00000000	0.98692308	0.04025148	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-10-18	42	0.99000000	0.98451923	0.03265533	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-10-25	43	1.04000000	0.98134615	0.08582840	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-11-01	44	0.97000000	0.97826923	0.01890533	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-11-08	45	0.97000000	0.97519231	0.02198225	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-11-15	46	0.92000000	0.97163462	-0.02446006	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-11-22	47	0.96000000	0.96894231	0.01823225	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-11-29	48	0.99000000	0.96701923	0.05015533	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-12-06	49	0.89000000	0.96586538	-0.04869083	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-12-13	50	0.93000000	0.96615385	-0.00897929	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-12-20	51	0.98000000	0.96673077	0.04044379	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2015-12-27	52	0.95000000	0.96653846	0.01063609	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-01-03	1	0.86000000	0.96653846	-0.07936391	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-01-10	2	0.93000000	0.96701923	-0.00984467	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-01-17	3	0.94000000	0.96807692	-0.00090237	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-01-24	4	0.95000000	0.97009615	0.00707840	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-01-31	5	0.93000000	0.97269231	-0.01551775	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-02-07	6	0.76000000	0.97500000	-0.18782544	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-02-14	7	0.88000000	0.97663462	-0.06946006	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-02-21	8	0.94000000	0.97750000	-0.01032544	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-02-28	9	0.91000000	0.97788462	-0.04071006	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-03-06	10	0.95000000	0.97826923	-0.00109467	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-03-13	11	0.93000000	0.97894231	-0.02176775	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-03-20	12	0.93000000	0.98067308	-0.02349852	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-03-27	13	0.94000000	0.98375000	-0.01657544	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-04-03	14	0.94000000	0.98759615	-0.02042160	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-04-10	15	0.90000000	0.99221154	-0.06503698	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-04-17	16	0.90000000	0.99778846	-0.07061391	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-04-24	17	0.87000000	1.00365385	-0.10647929	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-05-01	18	0.84000000	1.01096154	-0.14378698	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-05-08	19	0.82000000	1.01990385	-0.17272929	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-05-15	20	0.89000000	1.02865385	-0.11147929	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-05-22	21	0.93000000	1.03586538	-0.07869083	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-05-29	22	0.94000000	1.04096154	-0.07378698	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-06-05	23	0.97000000	1.04413462	-0.04696006	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-06-12	24	1.04000000	1.04567308	0.02150148	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-06-19	25	1.02000000	1.04596154	0.00121302	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-06-26	26	1.04000000	1.04625000	0.02092456	-0.02717456	1
+TotalUS	conventional	centered_52_week_average	2016-07-03	27	1.06000000		0.05553994		1
+TotalUS	conventional	centered_52_week_average	2016-07-10	28	1.10000000		0.08717456		1
+TotalUS	conventional	centered_52_week_average	2016-07-17	29	1.15000000		0.08880917		1
+TotalUS	conventional	centered_52_week_average	2016-07-24	30	1.20000000		0.09053994		1
+TotalUS	conventional	centered_52_week_average	2016-07-31	31	1.23000000		0.11102071		1
+TotalUS	conventional	centered_52_week_average	2016-08-07	32	1.15000000		0.07246302		1
+TotalUS	conventional	centered_52_week_average	2016-08-14	33	1.12000000		0.07573225		1
+TotalUS	conventional	centered_52_week_average	2016-08-21	34	1.10000000		0.10794379		1
+TotalUS	conventional	centered_52_week_average	2016-08-28	35	1.09000000		0.09928994		1
+TotalUS	conventional	centered_52_week_average	2016-09-04	36	1.04000000		0.05053994		1
+TotalUS	conventional	centered_52_week_average	2016-09-11	37	1.08000000		0.06227071		1
+TotalUS	conventional	centered_52_week_average	2016-09-18	38	1.15000000		0.05409763		1
+TotalUS	conventional	centered_52_week_average	2016-09-25	39	1.22000000		0.06582840		1
+TotalUS	conventional	centered_52_week_average	2016-10-02	40	1.23000000		0.05794379		1
+TotalUS	conventional	centered_52_week_average	2016-10-09	41	1.27000000		0.04025148		1
+TotalUS	conventional	centered_52_week_average	2016-10-16	42	1.30000000		0.03265533		1
+TotalUS	conventional	centered_52_week_average	2016-10-23	43	1.34000000		0.08582840		1
+TotalUS	conventional	centered_52_week_average	2016-10-30	44	1.43000000		0.01890533		1
+TotalUS	conventional	centered_52_week_average	2016-11-06	45	1.44000000		0.02198225		1
+TotalUS	conventional	centered_52_week_average	2016-11-13	46	1.36000000		-0.02446006		1
+TotalUS	conventional	centered_52_week_average	2016-11-20	47	1.27000000		0.01823225		1
+TotalUS	conventional	centered_52_week_average	2016-11-27	48	1.21000000		0.05015533		1
+TotalUS	conventional	centered_52_week_average	2016-12-04	49	1.00000000		-0.04869083		1
+TotalUS	conventional	centered_52_week_average	2016-12-11	50	0.98000000		-0.00897929		1
+TotalUS	conventional	centered_52_week_average	2016-12-18	51	0.96000000		0.04044379		1
+TotalUS	conventional	centered_52_week_average	2016-12-25	52	1.00000000		0.01063609		1
+TotalUS	organic	linear_with_week_effects	2015-01-04	1	1.46000000	1.51305843	-0.05709689	0.00403846	2
+TotalUS	organic	linear_with_week_effects	2015-01-11	2	1.42000000	1.51263683	-0.11667530	0.02403846	2
+TotalUS	organic	linear_with_week_effects	2015-01-18	3	1.42000000	1.51221524	-0.07125370	-0.02096154	2
+TotalUS	organic	linear_with_week_effects	2015-01-25	4	1.53000000	1.51179364	-0.03083210	0.04903846	2
+TotalUS	organic	linear_with_week_effects	2015-02-01	5	1.36000000	1.51137204	-0.10541050	-0.04596154	2
+TotalUS	organic	linear_with_week_effects	2015-02-08	6	1.48000000	1.51095044	-0.03998891	0.00903846	2
+TotalUS	organic	linear_with_week_effects	2015-02-15	7	1.58000000	1.51052885	-0.02456731	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-02-22	8	1.51000000	1.51010725	-0.01914571	0.01903846	2
+TotalUS	organic	linear_with_week_effects	2015-03-01	9	1.40000000	1.50968565	-0.07872411	-0.03096154	2
+TotalUS	organic	linear_with_week_effects	2015-03-08	10	1.49000000	1.50926405	-0.11330251	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-03-15	11	1.50000000	1.50884246	-0.10288092	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-03-22	12	1.49000000	1.50842086	-0.11745932	0.09903846	2
+TotalUS	organic	linear_with_week_effects	2015-03-29	13	1.60000000	1.50799926	0.02296228	0.06903846	2
+TotalUS	organic	linear_with_week_effects	2015-04-05	14	1.63000000	1.50757766	0.03838388	0.08403846	2
+TotalUS	organic	linear_with_week_effects	2015-04-12	15	1.53000000	1.50715607	-0.10119453	0.12403846	2
+TotalUS	organic	linear_with_week_effects	2015-04-19	16	1.59000000	1.50673447	-0.01077293	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-04-26	17	1.45000000	1.50631287	-0.14535133	0.08903846	2
+TotalUS	organic	linear_with_week_effects	2015-05-03	18	1.37000000	1.50589127	-0.16992973	0.03403846	2
+TotalUS	organic	linear_with_week_effects	2015-05-10	19	1.42000000	1.50546967	-0.13450814	0.04903846	2
+TotalUS	organic	linear_with_week_effects	2015-05-17	20	1.50000000	1.50504808	-0.01908654	0.01403846	2
+TotalUS	organic	linear_with_week_effects	2015-05-24	21	1.59000000	1.50462648	-0.01866494	0.10403846	2
+TotalUS	organic	linear_with_week_effects	2015-05-31	22	1.58000000	1.50420488	0.00175666	0.07403846	2
+TotalUS	organic	linear_with_week_effects	2015-06-07	23	1.67000000	1.50378328	0.05717825	0.10903846	2
+TotalUS	organic	linear_with_week_effects	2015-06-14	24	1.68000000	1.50336169	0.07259985	0.10403846	2
+TotalUS	organic	linear_with_week_effects	2015-06-21	25	1.66000000	1.50294009	0.06302145	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-06-28	26	1.64000000	1.50251849	0.07844305	0.05903846	2
+TotalUS	organic	linear_with_week_effects	2015-07-05	27	1.00000000	1.50209689	-0.25613536	-0.24596154	2
+TotalUS	organic	linear_with_week_effects	2015-07-12	28	1.00000000	1.50167530	-0.23571376	-0.26596154	2
+TotalUS	organic	linear_with_week_effects	2015-07-19	29	1.00000000	1.50125370	-0.17529216	-0.32596154	2
+TotalUS	organic	linear_with_week_effects	2015-07-26	30	1.00000000	1.50083210	-0.16487056	-0.33596154	2
+TotalUS	organic	linear_with_week_effects	2015-08-02	31	1.00000000	1.50041050	-0.19944896	-0.30096154	2
+TotalUS	organic	linear_with_week_effects	2015-08-09	32	1.00000000	1.49998891	-0.21402737	-0.28596154	2
+TotalUS	organic	linear_with_week_effects	2015-08-16	33	1.75000000	1.49956731	0.12639423	0.12403846	2
+TotalUS	organic	linear_with_week_effects	2015-08-23	34	1.72000000	1.49914571	0.12681583	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-08-30	35	1.66000000	1.49872411	0.08723743	0.07403846	2
+TotalUS	organic	linear_with_week_effects	2015-09-06	36	1.78000000	1.49830251	0.17265902	0.10903846	2
+TotalUS	organic	linear_with_week_effects	2015-09-13	37	1.80000000	1.49788092	0.17308062	0.12903846	2
+TotalUS	organic	linear_with_week_effects	2015-09-20	38	1.77000000	1.49745932	0.23350222	0.03903846	2
+TotalUS	organic	linear_with_week_effects	2015-09-27	39	1.75000000	1.49703772	0.23392382	0.01903846	2
+TotalUS	organic	linear_with_week_effects	2015-10-04	40	1.72000000	1.49661612	0.22934541	-0.00596154	2
+TotalUS	organic	linear_with_week_effects	2015-10-11	41	1.69000000	1.49619453	0.11976701	0.07403846	2
+TotalUS	organic	linear_with_week_effects	2015-10-18	42	1.71000000	1.49577293	0.12018861	0.09403846	2
+TotalUS	organic	linear_with_week_effects	2015-10-25	43	1.62000000	1.49535133	0.14061021	-0.01596154	2
+TotalUS	organic	linear_with_week_effects	2015-11-01	44	1.47000000	1.49492973	0.21603180	-0.24096154	2
+TotalUS	organic	linear_with_week_effects	2015-11-08	45	1.54000000	1.49450814	0.12645340	-0.08096154	2
+TotalUS	organic	linear_with_week_effects	2015-11-15	46	1.60000000	1.49408654	0.16687500	-0.06096154	2
+TotalUS	organic	linear_with_week_effects	2015-11-22	47	1.49000000	1.49366494	0.07729660	-0.08096154	2
+TotalUS	organic	linear_with_week_effects	2015-11-29	48	1.50000000	1.49324334	0.08771820	-0.08096154	2
+TotalUS	organic	linear_with_week_effects	2015-12-06	49	1.52000000	1.49282175	0.05813979	-0.03096154	2
+TotalUS	organic	linear_with_week_effects	2015-12-13	50	1.43000000	1.49240015	-0.05643861	-0.00596154	2
+TotalUS	organic	linear_with_week_effects	2015-12-20	51	1.53000000	1.49197855	-0.00101701	0.03903846	2
+TotalUS	organic	linear_with_week_effects	2015-12-27	52	1.52000000	1.49155695	-0.05059541	0.07903846	2
+TotalUS	organic	linear_with_week_effects	2016-01-03	1	1.43000000	1.49113536	-0.05709689	-0.00403846	2
+TotalUS	organic	linear_with_week_effects	2016-01-10	2	1.35000000	1.49071376	-0.11667530	-0.02403846	2
+TotalUS	organic	linear_with_week_effects	2016-01-17	3	1.44000000	1.49029216	-0.07125370	0.02096154	2
+TotalUS	organic	linear_with_week_effects	2016-01-24	4	1.41000000	1.48987056	-0.03083210	-0.04903846	2
+TotalUS	organic	linear_with_week_effects	2016-01-31	5	1.43000000	1.48944896	-0.10541050	0.04596154	2
+TotalUS	organic	linear_with_week_effects	2016-02-07	6	1.44000000	1.48902737	-0.03998891	-0.00903846	2
+TotalUS	organic	linear_with_week_effects	2016-02-14	7	1.37000000	1.48860577	-0.02456731	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-02-21	8	1.45000000	1.48818417	-0.01914571	-0.01903846	2
+TotalUS	organic	linear_with_week_effects	2016-02-28	9	1.44000000	1.48776257	-0.07872411	0.03096154	2
+TotalUS	organic	linear_with_week_effects	2016-03-06	10	1.28000000	1.48734098	-0.11330251	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-03-13	11	1.29000000	1.48691938	-0.10288092	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-03-20	12	1.27000000	1.48649778	-0.11745932	-0.09903846	2
+TotalUS	organic	linear_with_week_effects	2016-03-27	13	1.44000000	1.48607618	0.02296228	-0.06903846	2
+TotalUS	organic	linear_with_week_effects	2016-04-03	14	1.44000000	1.48565459	0.03838388	-0.08403846	2
+TotalUS	organic	linear_with_week_effects	2016-04-10	15	1.26000000	1.48523299	-0.10119453	-0.12403846	2
+TotalUS	organic	linear_with_week_effects	2016-04-17	16	1.38000000	1.48481139	-0.01077293	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-04-24	17	1.25000000	1.48438979	-0.14535133	-0.08903846	2
+TotalUS	organic	linear_with_week_effects	2016-05-01	18	1.28000000	1.48396820	-0.16992973	-0.03403846	2
+TotalUS	organic	linear_with_week_effects	2016-05-08	19	1.30000000	1.48354660	-0.13450814	-0.04903846	2
+TotalUS	organic	linear_with_week_effects	2016-05-15	20	1.45000000	1.48312500	-0.01908654	-0.01403846	2
+TotalUS	organic	linear_with_week_effects	2016-05-22	21	1.36000000	1.48270340	-0.01866494	-0.10403846	2
+TotalUS	organic	linear_with_week_effects	2016-05-29	22	1.41000000	1.48228180	0.00175666	-0.07403846	2
+TotalUS	organic	linear_with_week_effects	2016-06-05	23	1.43000000	1.48186021	0.05717825	-0.10903846	2
+TotalUS	organic	linear_with_week_effects	2016-06-12	24	1.45000000	1.48143861	0.07259985	-0.10403846	2
+TotalUS	organic	linear_with_week_effects	2016-06-19	25	1.45000000	1.48101701	0.06302145	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-06-26	26	1.50000000	1.48059541	0.07844305	-0.05903846	2
+TotalUS	organic	linear_with_week_effects	2016-07-03	27	1.47000000	1.48017382	-0.25613536	0.24596154	2
+TotalUS	organic	linear_with_week_effects	2016-07-10	28	1.51000000	1.47975222	-0.23571376	0.26596154	2
+TotalUS	organic	linear_with_week_effects	2016-07-17	29	1.63000000	1.47933062	-0.17529216	0.32596154	2
+TotalUS	organic	linear_with_week_effects	2016-07-24	30	1.65000000	1.47890902	-0.16487056	0.33596154	2
+TotalUS	organic	linear_with_week_effects	2016-07-31	31	1.58000000	1.47848743	-0.19944896	0.30096154	2
+TotalUS	organic	linear_with_week_effects	2016-08-07	32	1.55000000	1.47806583	-0.21402737	0.28596154	2
+TotalUS	organic	linear_with_week_effects	2016-08-14	33	1.48000000	1.47764423	0.12639423	-0.12403846	2
+TotalUS	organic	linear_with_week_effects	2016-08-21	34	1.51000000	1.47722263	0.12681583	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-08-28	35	1.49000000	1.47680104	0.08723743	-0.07403846	2
+TotalUS	organic	linear_with_week_effects	2016-09-04	36	1.54000000	1.47637944	0.17265902	-0.10903846	2
+TotalUS	organic	linear_with_week_effects	2016-09-11	37	1.52000000	1.47595784	0.17308062	-0.12903846	2
+TotalUS	organic	linear_with_week_effects	2016-09-18	38	1.67000000	1.47553624	0.23350222	-0.03903846	2
+TotalUS	organic	linear_with_week_effects	2016-09-25	39	1.69000000	1.47511464	0.23392382	-0.01903846	2
+TotalUS	organic	linear_with_week_effects	2016-10-02	40	1.71000000	1.47469305	0.22934541	0.00596154	2
+TotalUS	organic	linear_with_week_effects	2016-10-09	41	1.52000000	1.47427145	0.11976701	-0.07403846	2
+TotalUS	organic	linear_with_week_effects	2016-10-16	42	1.50000000	1.47384985	0.12018861	-0.09403846	2
+TotalUS	organic	linear_with_week_effects	2016-10-23	43	1.63000000	1.47342825	0.14061021	0.01596154	2
+TotalUS	organic	linear_with_week_effects	2016-10-30	44	1.93000000	1.47300666	0.21603180	0.24096154	2
+TotalUS	organic	linear_with_week_effects	2016-11-06	45	1.68000000	1.47258506	0.12645340	0.08096154	2
+TotalUS	organic	linear_with_week_effects	2016-11-13	46	1.70000000	1.47216346	0.16687500	0.06096154	2
+TotalUS	organic	linear_with_week_effects	2016-11-20	47	1.63000000	1.47174186	0.07729660	0.08096154	2
+TotalUS	organic	linear_with_week_effects	2016-11-27	48	1.64000000	1.47132027	0.08771820	0.08096154	2
+TotalUS	organic	linear_with_week_effects	2016-12-04	49	1.56000000	1.47089867	0.05813979	0.03096154	2
+TotalUS	organic	linear_with_week_effects	2016-12-11	50	1.42000000	1.47047707	-0.05643861	0.00596154	2
+TotalUS	organic	linear_with_week_effects	2016-12-18	51	1.43000000	1.47005547	-0.00101701	-0.03903846	2
+TotalUS	organic	linear_with_week_effects	2016-12-25	52	1.34000000	1.46963388	-0.05059541	-0.07903846	2
+TotalUS	organic	centered_52_week_average	2015-01-04	1	1.46000000		0.03358728		1
+TotalUS	organic	centered_52_week_average	2015-01-11	2	1.42000000		-0.05583580		1
+TotalUS	organic	centered_52_week_average	2015-01-18	3	1.42000000		0.02320266		1
+TotalUS	organic	centered_52_week_average	2015-01-25	4	1.53000000		-0.01910503		1
+TotalUS	organic	centered_52_week_average	2015-02-01	5	1.36000000		-0.01093195		1
+TotalUS	organic	centered_52_week_average	2015-02-08	6	1.48000000		-0.01179734		1
+TotalUS	organic	centered_52_week_average	2015-02-15	7	1.58000000		-0.08448964		1
+TotalUS	organic	centered_52_week_average	2015-02-22	8	1.51000000		0.00012574		1
+TotalUS	organic	centered_52_week_average	2015-03-01	9	1.40000000		-0.00622041		1
+TotalUS	organic	centered_52_week_average	2015-03-08	10	1.49000000		-0.16227811		1
+TotalUS	organic	centered_52_week_average	2015-03-15	11	1.50000000		-0.14727811		1
+TotalUS	organic	centered_52_week_average	2015-03-22	12	1.49000000		-0.16362426		1
+TotalUS	organic	centered_52_week_average	2015-03-29	13	1.60000000		0.00791420		1
+TotalUS	organic	centered_52_week_average	2015-04-05	14	1.63000000		0.00858728		1
+TotalUS	organic	centered_52_week_average	2015-04-12	15	1.53000000		-0.16968195		1
+TotalUS	organic	centered_52_week_average	2015-04-19	16	1.59000000		-0.04602811		1
+TotalUS	organic	centered_52_week_average	2015-04-26	17	1.45000000		-0.17410503		1
+TotalUS	organic	centered_52_week_average	2015-05-03	18	1.37000000		-0.14862426		1
+TotalUS	organic	centered_52_week_average	2015-05-10	19	1.42000000		-0.13439349		1
+TotalUS	organic	centered_52_week_average	2015-05-17	20	1.50000000		0.01329882		1
+TotalUS	organic	centered_52_week_average	2015-05-24	21	1.59000000		-0.07900888		1
+TotalUS	organic	centered_52_week_average	2015-05-31	22	1.58000000		-0.03170118		1
+TotalUS	organic	centered_52_week_average	2015-06-07	23	1.67000000		-0.01343195		1
+TotalUS	organic	centered_52_week_average	2015-06-14	24	1.68000000		0.00627959		1
+TotalUS	organic	centered_52_week_average	2015-06-21	25	1.66000000		0.00733728		1
+TotalUS	organic	centered_52_week_average	2015-06-28	26	1.64000000		0.06002959		1
+TotalUS	organic	centered_52_week_average	2015-07-05	27	1.00000000	1.50201923	-0.45987426	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-07-12	28	1.00000000	1.50105769	-0.45891272	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-07-19	29	1.00000000	1.50057692	-0.45843195	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-07-26	30	1.00000000	1.49961538	-0.45747041	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-08-02	31	1.00000000	1.49913462	-0.45698964	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-08-09	32	1.00000000	1.49942308	-0.45727811	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-08-16	33	1.75000000	1.49701923	0.29512574	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-08-23	34	1.72000000	1.49442308	0.26772189	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-08-30	35	1.66000000	1.49423077	0.20791420	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-09-06	36	1.78000000	1.49259615	0.32954882	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-09-13	37	1.80000000	1.48855769	0.35358728	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-09-20	38	1.77000000	1.48442308	0.32772189	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-09-27	39	1.75000000	1.48076923	0.31137574	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-10-04	40	1.72000000	1.47740385	0.28474112	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-10-11	41	1.69000000	1.47298077	0.25916420	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-10-18	42	1.71000000	1.46836538	0.28377959	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-10-25	43	1.62000000	1.46442308	0.19772189	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-11-01	44	1.47000000	1.46163462	0.05051036	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-11-08	45	1.54000000	1.45961538	0.12252959	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-11-15	46	1.60000000	1.45798077	0.18416420	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-11-22	47	1.49000000	1.45528846	0.07685651	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-11-29	48	1.50000000	1.45144231	0.09070266	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-12-06	49	1.52000000	1.44750000	0.11464497	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-12-13	50	1.43000000	1.44298077	0.02916420	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-12-20	51	1.53000000	1.43875000	0.13339497	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2015-12-27	52	1.52000000	1.43538462	0.12676036	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-01-03	1	1.43000000	1.43855769	0.03358728	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-01-10	2	1.35000000	1.44798077	-0.05583580	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-01-17	3	1.44000000	1.45894231	0.02320266	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-01-24	4	1.41000000	1.47125000	-0.01910503	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-01-31	5	1.43000000	1.48307692	-0.01093195	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-02-07	6	1.44000000	1.49394231	-0.01179734	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-02-14	7	1.37000000	1.49663462	-0.08448964	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-02-21	8	1.45000000	1.49201923	0.00012574	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-02-28	9	1.44000000	1.48836538	-0.00622041	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-03-06	10	1.28000000	1.48442308	-0.16227811	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-03-13	11	1.29000000	1.47942308	-0.14727811	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-03-20	12	1.27000000	1.47576923	-0.16362426	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-03-27	13	1.44000000	1.47423077	0.00791420	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-04-03	14	1.44000000	1.47355769	0.00858728	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-04-10	15	1.26000000	1.47182692	-0.16968195	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-04-17	16	1.38000000	1.46817308	-0.04602811	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-04-24	17	1.25000000	1.46625000	-0.17410503	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-05-01	18	1.28000000	1.47076923	-0.14862426	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-05-08	19	1.30000000	1.47653846	-0.13439349	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-05-15	20	1.45000000	1.47884615	0.01329882	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-05-22	21	1.36000000	1.48115385	-0.07900888	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-05-29	22	1.41000000	1.48384615	-0.03170118	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-06-05	23	1.43000000	1.48557692	-0.01343195	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-06-12	24	1.45000000	1.48586538	0.00627959	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-06-19	25	1.45000000	1.48480769	0.00733728	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-06-26	26	1.50000000	1.48211538	0.06002959	-0.04214497	1
+TotalUS	organic	centered_52_week_average	2016-07-03	27	1.47000000		-0.45987426		1
+TotalUS	organic	centered_52_week_average	2016-07-10	28	1.51000000		-0.45891272		1
+TotalUS	organic	centered_52_week_average	2016-07-17	29	1.63000000		-0.45843195		1
+TotalUS	organic	centered_52_week_average	2016-07-24	30	1.65000000		-0.45747041		1
+TotalUS	organic	centered_52_week_average	2016-07-31	31	1.58000000		-0.45698964		1
+TotalUS	organic	centered_52_week_average	2016-08-07	32	1.55000000		-0.45727811		1
+TotalUS	organic	centered_52_week_average	2016-08-14	33	1.48000000		0.29512574		1
+TotalUS	organic	centered_52_week_average	2016-08-21	34	1.51000000		0.26772189		1
+TotalUS	organic	centered_52_week_average	2016-08-28	35	1.49000000		0.20791420		1
+TotalUS	organic	centered_52_week_average	2016-09-04	36	1.54000000		0.32954882		1
+TotalUS	organic	centered_52_week_average	2016-09-11	37	1.52000000		0.35358728		1
+TotalUS	organic	centered_52_week_average	2016-09-18	38	1.67000000		0.32772189		1
+TotalUS	organic	centered_52_week_average	2016-09-25	39	1.69000000		0.31137574		1
+TotalUS	organic	centered_52_week_average	2016-10-02	40	1.71000000		0.28474112		1
+TotalUS	organic	centered_52_week_average	2016-10-09	41	1.52000000		0.25916420		1
+TotalUS	organic	centered_52_week_average	2016-10-16	42	1.50000000		0.28377959		1
+TotalUS	organic	centered_52_week_average	2016-10-23	43	1.63000000		0.19772189		1
+TotalUS	organic	centered_52_week_average	2016-10-30	44	1.93000000		0.05051036		1
+TotalUS	organic	centered_52_week_average	2016-11-06	45	1.68000000		0.12252959		1
+TotalUS	organic	centered_52_week_average	2016-11-13	46	1.70000000		0.18416420		1
+TotalUS	organic	centered_52_week_average	2016-11-20	47	1.63000000		0.07685651		1
+TotalUS	organic	centered_52_week_average	2016-11-27	48	1.64000000		0.09070266		1
+TotalUS	organic	centered_52_week_average	2016-12-04	49	1.56000000		0.11464497		1
+TotalUS	organic	centered_52_week_average	2016-12-11	50	1.42000000		0.02916420		1
+TotalUS	organic	centered_52_week_average	2016-12-18	51	1.43000000		0.13339497		1
+TotalUS	organic	centered_52_week_average	2016-12-25	52	1.34000000		0.12676036		1
